@@ -24,7 +24,7 @@
     },
     "leaderboard": {
       "label": "Clasificación (carreras más largas).",
-      "text": "El juego envía a Unity Gaming Services (Leaderboards y Cloud Code), vinculados a tu ID de jugador anónimo, tu nombre en la clasificación, la distancia de tu carrera más larga en metros y cuánto duró esa carrera, en segundos. Tu nombre en la clasificación es uno que escribes tú; si inicias sesión con Google Play Juegos, es tu nombre de jugador de Play Juegos; si no, el juego inventa uno, como «Thief1234». No uses tu nombre real. El nombre y la distancia se muestran públicamente a otros jugadores en la clasificación. El tiempo de la carrera no se muestra: nuestro servidor lo usa solo para comprobar que la carrera era posible antes de publicarla. Las entradas se guardan mientras exista la clasificación; escríbenos (consulta más abajo) para que eliminemos la tuya."
+      "text": "El juego envía a Unity Gaming Services (Leaderboards y Cloud Code), vinculados a tu ID de jugador anónimo, tu nombre en la clasificación, la distancia de tu carrera más larga en metros y cuánto duró esa carrera, en segundos. Tu nombre en la clasificación es uno que escribes en Ajustes (de 3 a 16 letras o cifras). Mientras no lo hagas, es tu nombre de jugador de Play Juegos si inicias sesión con Google Play Juegos y, si no, un nombre que el juego inventa, como «Thief1234». No uses tu nombre real. El nombre y la distancia se muestran públicamente a otros jugadores en la clasificación. El tiempo de la carrera no se muestra: nuestro servidor lo usa solo para comprobar que la carrera era posible antes de publicarla. Las entradas se guardan mientras exista la clasificación; escríbenos (consulta más abajo) para que eliminemos la tuya."
     },
     "playgames": {
       "label": "Google Play Juegos (Android, opcional).",
@@ -102,7 +102,8 @@
     "li1": "Anuncios: cambia tu consentimiento con el botón Privacidad de anuncios en Ajustes (donde se muestra un formulario de consentimiento), o restablece o limita el identificador de publicidad en los ajustes del teléfono. En iPhone puedes cambiar si el juego puede rastrearte en los Ajustes del teléfono. Comprar Quitar anuncios desactiva todos los anuncios.",
     "li2": "Jugar sin conexión: el juego funciona sin internet. Los anuncios, la compra y la búsqueda de actualizaciones necesitan conexión.",
     "li3": "Borrar datos: al desinstalar el juego se borra todo lo que guardó en tu teléfono. Para pedirnos que eliminemos tu entrada de la clasificación, escríbenos (consulta más abajo); como tu ID de jugador es anónimo, es posible que te pidamos datos como tu nombre en la clasificación y fechas aproximadas para poder localizar tus registros. Google y las tiendas conservan sus propios registros según sus políticas.",
-    "li4": "Google Play Juegos: puedes cerrar la sesión de Google Play Juegos o cambiar quién ve tu perfil en la configuración de Google Play Juegos; los datos de Play Juegos se administran en tu propio perfil de Play Juegos. Para desvincular tu lugar en la clasificación de tu cuenta de Play Juegos, contáctanos."
+    "li4": "Google Play Juegos: puedes cerrar la sesión de Google Play Juegos o cambiar quién ve tu perfil en la configuración de Google Play Juegos; los datos de Play Juegos se administran en tu propio perfil de Play Juegos. Para desvincular tu lugar en la clasificación de tu cuenta de Play Juegos, contáctanos.",
+    "li5": "Nombre en la clasificación: puedes cambiarlo cuando quieras en Ajustes, en Jugador (de 3 a 16 letras o cifras). El nombre que escribas sustituye al nombre generado y a tu nombre de jugador de Play Juegos, y el nombre nuevo se muestra en la clasificación. No uses tu nombre real."
   },
   "providers": {
     "title": "Quién procesa tu información",

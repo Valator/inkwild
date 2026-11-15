@@ -24,7 +24,7 @@
     },
     "leaderboard": {
       "label": "Leaderboard (longest runs).",
-      "text": "The game sends Unity Gaming Services (Leaderboards and Cloud Code), linked to your anonymous player ID, your leaderboard name, the distance of your longest run in metres, and how long that run took in seconds. Your leaderboard name is one you type; if you sign in with Google Play Games it is your Play Games gamer name; otherwise the game makes one up, like \"Thief1234\". Please do not use your real name. The name and distance are shown publicly to other players on the leaderboard. The running time is not shown: our server uses it only to check that the run was possible before posting it. Entries are kept while the leaderboard exists; contact us (see below) to have yours removed."
+      "text": "The game sends Unity Gaming Services (Leaderboards and Cloud Code), linked to your anonymous player ID, your leaderboard name, the distance of your longest run in metres, and how long that run took in seconds. Your leaderboard name is one you type in Settings (3 to 16 letters or digits). Until you do, it is your Play Games gamer name if you sign in with Google Play Games, and otherwise a name the game makes up, like \"Thief1234\". Please do not use your real name. The name and distance are shown publicly to other players on the leaderboard. The running time is not shown: our server uses it only to check that the run was possible before posting it. Entries are kept while the leaderboard exists; contact us (see below) to have yours removed."
     },
     "playgames": {
       "label": "Google Play Games (Android, optional).",
@@ -102,7 +102,8 @@
     "li1": "Ads: change your consent with the Ad privacy button in Settings (where a consent form is shown), or reset or limit the advertising identifier in your phone's settings. On iPhone you can change whether the game may track you in the phone's Settings. Buying Remove Ads turns every ad off.",
     "li2": "Offline play: the game works without a connection. Ads, the purchase, and the update check need one.",
     "li3": "Deleting data: uninstalling the game deletes everything it saved on your phone. To ask us to remove your leaderboard entry, contact us (see below); because your player ID is anonymous, we may ask for details such as your leaderboard name and approximate dates so we can find your records. Google and the stores keep their own records under their own policies.",
-    "li4": "Google Play Games: you can sign out of Google Play Games or change who sees your profile in the Google Play Games settings; Play Games data is managed in your own Play Games profile. To have your leaderboard place unlinked from your Play Games account, contact us."
+    "li4": "Google Play Games: you can sign out of Google Play Games or change who sees your profile in the Google Play Games settings; Play Games data is managed in your own Play Games profile. To have your leaderboard place unlinked from your Play Games account, contact us.",
+    "li5": "Leaderboard name: you can change it at any time in Settings, under Player (3 to 16 letters or digits). The name you type replaces the generated name and your Play Games gamer name, and the new name is shown on the leaderboard. Please do not use your real name."
   },
   "providers": {
     "title": "Who processes your information",

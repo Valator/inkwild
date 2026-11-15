@@ -24,9 +24,9 @@ function renderFortuna(locale: LocaleCode) {
 }
 
 describe.each([
-  ['en', 'Privacy Policy', 'Last updated: November 11, 2026', 'Device statistics.'],
-  ['es', 'Política de privacidad', 'Última actualización: 11 de noviembre de 2026', 'Estadísticas del dispositivo.'],
-  ['zh', '隐私政策', '最后更新：2026年11月11日', '设备统计信息。'],
+  ['en', 'Privacy Policy', 'Last updated: November 15, 2026', 'Device statistics.'],
+  ['es', 'Política de privacidad', 'Última actualización: 15 de noviembre de 2026', 'Estadísticas del dispositivo.'],
+  ['zh', '隐私政策', '最后更新：2026年11月15日', '设备统计信息。'],
 ] as const)("Little Fortuna's privacy page in %s", (locale, title, updated, engineLabel) => {
   it('has one h1, the update date and a heading for every section', () => {
     renderFortuna(locale)
@@ -41,12 +41,23 @@ describe.each([
     expect(document.body.textContent).not.toMatch(/\{\{|\}\}/)
   })
 
-  it("is about Little Fortuna only: no Magical Garden, no player ID, no Ladder, no cloud save claims", () => {
+  it("is about Little Fortuna only: no Magical Garden, no LevelPlay", () => {
     renderFortuna(locale)
     // The footer legitimately links to both policies, so check the policy itself.
     expect(screen.getByRole('main').textContent).not.toMatch(/Magical Garden|LevelPlay/i)
     expect(document.body.textContent).toMatch(/Little Fortuna|小小福尔图娜/)
     expect(document.body.textContent).toMatch(/AdMob/)
+  })
+
+  it('describes the leaderboard and optional Play Games sign-in', () => {
+    renderFortuna(locale)
+    const main = screen.getByRole('main').textContent ?? ''
+    expect(main).toMatch(/Thief1234/)
+    expect(main).toMatch(/Unity Authentication/)
+    expect(main).toMatch(/Cloud Code/)
+    expect(main).toMatch(/Google Play (Games|Juegos)/)
+    expect(main).not.toMatch(/Ladder/)
+    expect(screen.getAllByRole('list').length).toBeGreaterThan(3)
   })
 
   it('keeps the Unity device statistics paragraph', () => {

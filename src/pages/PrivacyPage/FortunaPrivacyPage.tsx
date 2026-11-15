@@ -18,6 +18,15 @@ export function FortunaPrivacyPage() {
             <strong>{t('collect.device.label')}</strong> {t('collect.device.text')}
           </li>
           <li>
+            <strong>{t('collect.id.label')}</strong> {t('collect.id.text')}
+          </li>
+          <li>
+            <strong>{t('collect.leaderboard.label')}</strong> {t('collect.leaderboard.text')}
+          </li>
+          <li>
+            <strong>{t('collect.playgames.label')}</strong> {t('collect.playgames.text')}
+          </li>
+          <li>
             <strong>{t('collect.ads.label')}</strong> {t('collect.ads.text')}
           </li>
           <li>
@@ -79,6 +88,8 @@ export function FortunaPrivacyPage() {
           <li>{t('use.li2')}</li>
           <li>{t('use.li3')}</li>
           <li>{t('use.li4')}</li>
+          <li>{t('use.li5')}</li>
+          <li>{t('use.li6')}</li>
         </ul>
       </PolicySection>
 
@@ -87,6 +98,7 @@ export function FortunaPrivacyPage() {
           <li>{t('choices.li1')}</li>
           <li>{t('choices.li2')}</li>
           <li>{t('choices.li3')}</li>
+          <li>{t('choices.li4')}</li>
         </ul>
       </PolicySection>
 

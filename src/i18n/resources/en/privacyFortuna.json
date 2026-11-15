@@ -1,22 +1,34 @@
 {
   "meta": {
     "title": "Privacy Policy — Little Fortuna · InkWild Games",
-    "description": "How Little Fortuna handles your information: what stays on your phone, what the ads collect, and the choices you have."
+    "description": "How Little Fortuna handles your information: what stays on your phone, what the leaderboard and ads collect, and the choices you have."
   },
   "title": "Privacy Policy",
   "subtitle": "Little Fortuna: Thief & Tumble",
   "updated": "Last updated: {{date}}",
   "summary": {
     "title": "The short version",
-    "text": "Little Fortuna has no accounts, no sign-in, and no play statistics: your progress stays on your phone. The game contains ads from Google AdMob, which collect information to show and measure them, and it offers one optional one-time purchase that removes every ad."
+    "text": "Little Fortuna has no accounts of its own and no play statistics, and your progress stays on your phone. It has a worldwide leaderboard of longest runs: it gives you a random anonymous player ID and shows other players the name you choose and your longest run. On Android you can choose to sign in with Google Play Games, so your place on the leaderboard follows you to a new phone. The game contains ads from Google AdMob, which collect information to show and measure them, and it offers one optional one-time purchase that removes every ad."
   },
   "intro": "This policy explains what information Little Fortuna: Thief & Tumble (the \"game\") handles, why, and what choices you have. \"We\" means InkWild Games, the independent studio that makes the game.",
   "collect": {
     "title": "What the game handles",
-    "intro": "Little Fortuna asks for no email address, real name, or password, and it sends us nothing about how you play. This is everything it handles:",
+    "intro": "Little Fortuna asks for no email address, real name, or password, apart from your leaderboard entry, it sends us nothing about how you play. This is everything it handles:",
     "device": {
       "label": "Kept on your device only.",
-      "text": "Your gold, best distance, and number of finished runs; your upgrades, Thief Rank, guild jobs, and daily heist calendar; your tools, outfits, and treasures; the hazards you have already met; a record of your best run, so you can race it again; which how-to tips you have seen; your music, effects, vibration, Calm mode, and language settings; when you last saw an ad, so ads stay spaced out; and whether you own Remove Ads, so the game works offline. None of this is sent to us. Uninstalling the game deletes it."
+      "text": "Your gold, best distance, and number of finished runs; your upgrades, Thief Rank, guild jobs, and daily heist calendar; your tools, outfits, and treasures; the hazards you have already met; a record of your best run, so you can race it again; which how-to tips you have seen; your music, effects, vibration, Calm mode, and language settings; when you last saw an ad, so ads stay spaced out; and whether you own Remove Ads, so the game works offline. Apart from your leaderboard entry (described below), none of this is sent to us. Uninstalling the game deletes it."
+    },
+    "id": {
+      "label": "Anonymous player ID.",
+      "text": "When you first open the game it signs you in anonymously through Unity Authentication (part of Unity Gaming Services). The ID is a random code kept on your device. It is not linked to your name, email, or phone, unless you choose to link Google Play Games (see below)."
+    },
+    "leaderboard": {
+      "label": "Leaderboard (longest runs).",
+      "text": "The game sends Unity Gaming Services (Leaderboards and Cloud Code), linked to your anonymous player ID, your leaderboard name, the distance of your longest run in metres, and how long that run took in seconds. Your leaderboard name is one you type; if you sign in with Google Play Games it is your Play Games gamer name; otherwise the game makes one up, like \"Thief1234\". Please do not use your real name. The name and distance are shown publicly to other players on the leaderboard. The running time is not shown: our server uses it only to check that the run was possible before posting it. Entries are kept while the leaderboard exists; contact us (see below) to have yours removed."
+    },
+    "playgames": {
+      "label": "Google Play Games (Android, optional).",
+      "text": "If you choose to sign in with Google Play Games, your Play Games player ID is linked to your anonymous player ID in Unity Authentication, so your place on the leaderboard follows you to a new phone; Unity receives the Play Games player ID, never your email address. The game also posts your distances to a Google Play Games leaderboard, which Google shows with your Play Games profile name and picture, where other players may see them depending on your Play Games settings; Google handles this under its own privacy policy. The game does not use Play Games saved games. Apart from your Play Games gamer name, which the game can use as your leaderboard name, it does not receive your email address, real name, or profile picture."
     },
     "ads": {
       "label": "Advertising data.",
@@ -37,7 +49,7 @@
   },
   "nocollect": {
     "title": "What it does not collect",
-    "text": "The game has no accounts, no player ID of its own, no cloud saves, no leaderboards, and no play statistics or error reports. It does not collect your real name, email address, phone number, contacts, precise location, photos, or microphone or camera data. It never sees your payment card details; purchases are handled by Google Play or the Apple App Store."
+    "text": "The game has no accounts of its own, no cloud saves, and no play statistics or error reports. It does not collect your real name, email address, phone number, contacts, precise location, photos, or microphone or camera data. It never sees your payment card details; purchases are handled by Google Play or the Apple App Store."
   },
   "advertising": {
     "title": "Advertising",
@@ -81,17 +93,20 @@
     "li1": "To run the game and keep your progress on your phone.",
     "li2": "To show ads, and to turn them off if you buy Remove Ads.",
     "li3": "To check with the store whether you own Remove Ads.",
-    "li4": "On Android, to check whether a required update is available."
+    "li4": "On Android, to check whether a required update is available.",
+    "li5": "To show your name and longest run on the leaderboard, and to check that a run was possible before it is posted.",
+    "li6": "On Android, if you sign in with Google Play Games, to keep your place on the leaderboard when you get a new phone and to post your distances to its leaderboard."
   },
   "choices": {
     "title": "Your choices",
     "li1": "Ads: change your consent with the Ad privacy button in Settings (where a consent form is shown), or reset or limit the advertising identifier in your phone's settings. On iPhone you can change whether the game may track you in the phone's Settings. Buying Remove Ads turns every ad off.",
     "li2": "Offline play: the game works without a connection. Ads, the purchase, and the update check need one.",
-    "li3": "Deleting data: uninstalling the game deletes everything it saved on your phone. We keep none of your game data on our own servers, so there is nothing else for us to delete; Google and the stores keep their own records under their own policies. You can still contact us with any question."
+    "li3": "Deleting data: uninstalling the game deletes everything it saved on your phone. To ask us to remove your leaderboard entry, contact us (see below); because your player ID is anonymous, we may ask for details such as your leaderboard name and approximate dates so we can find your records. Google and the stores keep their own records under their own policies.",
+    "li4": "Google Play Games: you can sign out of Google Play Games or change who sees your profile in the Google Play Games settings; Play Games data is managed in your own Play Games profile. To have your leaderboard place unlinked from your Play Games account, contact us."
   },
   "providers": {
     "title": "Who processes your information",
-    "text": "We use Google AdMob (Google) to show ads, and Google Play or the Apple App Store for the Remove Ads purchase and, on Android, the update check. They process information under their own terms, and they may process it in countries other than yours, including the United States. We do not sell your name or contact details (we do not have them). The advertising data described under Advertising may be received by Google and its ad partners, which some laws describe as sharing information for advertising; you can limit this with the choices described there.",
+    "text": "We use Unity Gaming Services (Unity Technologies) for anonymous sign-in and the leaderboard, Google AdMob (Google) to show ads, Google Play Games (Google) for its optional sign-in and leaderboard on Android, and Google Play or the Apple App Store for the Remove Ads purchase and, on Android, the update check. They process information under their own terms, and they may process it in countries other than yours, including the United States. We do not sell your name or contact details (we do not have them). The advertising data described under Advertising may be received by Google and its ad partners, which some laws describe as sharing information for advertising; you can limit this with the choices described there.",
     "link": "Read Unity's privacy policy",
     "linkAria": "Unity's privacy policy (opens in a new tab)",
     "googleLink": "Read Google's privacy policy",
@@ -99,7 +114,7 @@
   },
   "retention": {
     "title": "How long we keep it",
-    "text": "The game keeps your progress on your phone until you uninstall it. We keep nothing about you on our own servers. Google and its ad partners keep advertising data, and the stores keep your purchase record, under their own policies."
+    "text": "The game keeps your progress on your phone until you uninstall it. Leaderboard entries are kept on Unity's servers while the leaderboard exists. Google and its ad partners keep advertising data, Google keeps your Play Games data, and the stores keep your purchase record, under their own policies."
   },
   "children": {
     "title": "Children",
@@ -115,7 +130,7 @@
   },
   "changes": {
     "title": "Changes to this policy",
-    "text": "If the game changes in a way that affects your privacy (for example by adding sign-in, cloud saves, achievements, or play statistics), we will update this policy before that version reaches you. The date at the top shows when it was last updated."
+    "text": "If the game changes in a way that affects your privacy (for example by adding cloud saves, achievements, or play statistics), we will update this policy before that version reaches you. The date at the top shows when it was last updated."
   },
   "website": {
     "title": "This website",

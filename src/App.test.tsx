@@ -2,7 +2,7 @@ import { act, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { describe, expect, it, vi } from 'vitest'
 import { LOCALE_STORAGE_KEY } from './i18n/storage'
-import { renderApp, setBrowserLanguages, setContactEmail } from './test/utils'
+import { clearSocialLinks, renderApp, setBrowserLanguages, setContactEmail } from './test/utils'
 
 const meta = (selector: string) => document.head.querySelector(selector)?.getAttribute('content')
 
@@ -87,7 +87,13 @@ describe('language selection', () => {
     const data = JSON.parse(document.head.querySelector('script#ld-organization')!.textContent!)
     expect(data).toMatchObject({ '@type': 'Organization', name: 'InkWild Games', url: 'https://inkwildgames.com/', inLanguage: 'es' })
     expect(data.description).toMatch(/estudio independiente/)
-    expect(data.sameAs).toBeUndefined()
+    expect(data.sameAs).toEqual([
+      'https://www.youtube.com/@inkwildgames',
+      'https://www.instagram.com/inkwildgames/',
+      'https://www.tiktok.com/@inkwildgames',
+      'https://x.com/InkWildGames',
+      'https://www.threads.com/@inkwildgames',
+    ])
   })
 })
 
@@ -263,6 +269,7 @@ describe('store badges and links without configured URLs', () => {
 
   it('hides social links and the email and shows translated placeholders', () => {
     setContactEmail('')
+    clearSocialLinks()
     renderApp()
     expect(screen.getByText('Our community links are on their way — check back soon.')).toBeInTheDocument()
     expect(screen.getByText('Our contact details will be shared here soon.')).toBeInTheDocument()
@@ -297,5 +304,35 @@ describe('keyboard and language control', () => {
     await user.keyboard('{Enter}')
     await act(async () => {})
     await waitFor(() => expect(document.documentElement.lang).toBe('es'))
+  })
+})
+
+describe("the studio's social profiles", () => {
+  const profiles: [string, string][] = [
+    ['TikTok', 'https://www.tiktok.com/@inkwildgames'],
+    ['Instagram', 'https://www.instagram.com/inkwildgames/'],
+    ['YouTube', 'https://www.youtube.com/@inkwildgames'],
+    ['X', 'https://x.com/InkWildGames'],
+    ['Threads', 'https://www.threads.com/@inkwildgames'],
+  ]
+
+  it.each([
+    ['en', 'Follow us', 'InkWild Games on'],
+    ['es', 'Síguenos', 'InkWild Games en'],
+    ['zh', '关注我们', 'InkWild Games在'],
+  ] as const)('are plain new-tab links in the contact section and the footer (%s)', (locale, heading, ariaStart) => {
+    renderApp(locale)
+    const contact = document.getElementById('contact')!
+    const footer = document.querySelector('footer')!
+    expect(within(contact).getByRole('heading', { name: heading })).toBeInTheDocument()
+    expect(within(footer).getByText(heading)).toBeInTheDocument()
+    for (const scope of [contact, footer]) {
+      for (const [name, href] of profiles) {
+        const link = within(scope).getByRole('link', { name: new RegExp(`^${ariaStart}\\s?${name}`) })
+        expect(link).toHaveAttribute('href', href)
+        expect(link).toHaveAttribute('target', '_blank')
+        expect(link).toHaveAttribute('rel', 'me noopener noreferrer')
+      }
+    }
   })
 })

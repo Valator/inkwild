@@ -4,6 +4,7 @@ import { afterEach, beforeEach, vi } from 'vitest'
 import { siteConfig } from '../config/siteConfig'
 
 const configuredEmail = siteConfig.contactEmail
+const configuredSocialLinks = { ...siteConfig.socialLinks }
 
 /** Queries that should report `matches: true` in the current test. */
 export const mediaState = new Map<string, boolean>()
@@ -41,6 +42,7 @@ beforeEach(() => {
 
 afterEach(() => {
   ;(siteConfig as { contactEmail: string }).contactEmail = configuredEmail
+  Object.assign(siteConfig.socialLinks, configuredSocialLinks)
   cleanup()
   vi.restoreAllMocks()
   document.head.querySelectorAll('meta[property], meta[name], link[rel="canonical"], script[type="application/ld+json"]').forEach((el) => {

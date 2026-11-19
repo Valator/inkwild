@@ -20,7 +20,7 @@ export function SocialLinks({ links = siteConfig.socialLinks }: SocialLinksProps
             className="social-links__link"
             href={href}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="me noopener noreferrer"
             aria-label={t('social.aria', { studioName: siteConfig.studioName, network: t(`social.${id}`) })}
           >
             <Icon width={22} height={22} />

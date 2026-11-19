@@ -61,3 +61,19 @@ export function DiscordIcon(props: IconProps) {
     </svg>
   )
 }
+
+export function XIcon(props: IconProps) {
+  return (
+    <svg {...base(props)}>
+      <path d="M17.7 3h3.1l-6.8 7.7L22 21h-6.3l-4.9-6.4L5.2 21H2.1l7.3-8.3L1.9 3h6.5l4.4 5.9L17.7 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11 14.500z" />
+    </svg>
+  )
+}
+
+export function ThreadsIcon(props: IconProps) {
+  return (
+    <svg {...base({ ...props, fill: 'none', stroke: 'currentColor', strokeWidth: 1.9, strokeLinecap: 'round', strokeLinejoin: 'round' })}>
+      <path d="M17.6 11.2c-.3-3.700-2.300-5.700-5.600-5.700-3.100 0-5.500 2.300-5.500 6.500s2.400 6.500 5.800 6.500c2.800 0 4.700-1.500 4.700-3.600 0-2.300-2-3.300-4.200-3.300-1.800 0-3 .8-3 2 0 1 .9 1.700 2.200 1.700 2.100 0 3.300-1.600 3.300-4.300z" />
+    </svg>
+  )
+}

@@ -20,6 +20,11 @@ export function setContactEmail(email: string) {
   ;(siteConfig as { contactEmail: string }).contactEmail = email
 }
 
+/** Temporarily clears every social profile; restored automatically after each test (see setup.ts). */
+export function clearSocialLinks() {
+  for (const key of Object.keys(siteConfig.socialLinks)) (siteConfig.socialLinks as Record<string, string>)[key] = ''
+}
+
 /** Renders the whole app. Without `locale`, the language is detected exactly as in production. */
 export function renderApp(locale?: LocaleCode) {
   const i18n = createI18n(locale)

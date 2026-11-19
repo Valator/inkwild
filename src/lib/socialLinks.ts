@@ -1,14 +1,16 @@
 import type { ComponentType, SVGProps } from 'react'
-import { DiscordIcon, InstagramIcon, TikTokIcon, YouTubeIcon } from '../components/icons/BrandIcons'
+import { DiscordIcon, InstagramIcon, ThreadsIcon, TikTokIcon, XIcon, YouTubeIcon } from '../components/icons/BrandIcons'
 import { toSafeExternalUrl } from '../config/links'
 import { siteConfig, type SiteConfig } from '../config/siteConfig'
 
 export type Network = keyof SiteConfig['socialLinks']
 
 const NETWORKS: readonly { id: Network; Icon: ComponentType<SVGProps<SVGSVGElement>> }[] = [
-  { id: 'youtube', Icon: YouTubeIcon },
-  { id: 'instagram', Icon: InstagramIcon },
   { id: 'tiktok', Icon: TikTokIcon },
+  { id: 'instagram', Icon: InstagramIcon },
+  { id: 'youtube', Icon: YouTubeIcon },
+  { id: 'x', Icon: XIcon },
+  { id: 'threads', Icon: ThreadsIcon },
   { id: 'discord', Icon: DiscordIcon },
 ]
 

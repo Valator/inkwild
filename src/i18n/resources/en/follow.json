@@ -2,12 +2,14 @@
   "title": "Be here when the magic blooms.",
   "description": "Magical Garden and Little Fortuna are coming soon to iOS and Android. Store and community links will appear here as soon as they're available.",
   "social": {
-    "title": "Follow the journey",
+    "title": "Follow us",
     "empty": "Our community links are on their way — check back soon.",
     "aria": "{{studioName}} on {{network}} (opens in a new tab)",
     "youtube": "YouTube",
     "instagram": "Instagram",
     "tiktok": "TikTok",
+    "x": "X",
+    "threads": "Threads",
     "discord": "Discord"
   },
   "contact": {

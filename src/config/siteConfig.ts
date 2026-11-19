@@ -30,6 +30,8 @@ export interface SiteConfig {
     readonly youtube: string
     readonly instagram: string
     readonly tiktok: string
+    readonly x: string
+    readonly threads: string
     readonly discord: string
   }
 }
@@ -47,9 +49,11 @@ export const siteConfig: SiteConfig = {
   persistLocale: true,
   supportedLocales: enabledLocales,
   socialLinks: {
-    youtube: '',
-    instagram: '',
-    tiktok: '',
+    youtube: 'https://www.youtube.com/@inkwildgames',
+    instagram: 'https://www.instagram.com/inkwildgames/',
+    tiktok: 'https://www.tiktok.com/@inkwildgames',
+    x: 'https://x.com/InkWildGames',
+    threads: 'https://www.threads.com/@inkwildgames',
     discord: '',
   },
 }

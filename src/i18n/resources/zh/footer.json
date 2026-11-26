@@ -1,5 +1,6 @@
 {
   "tagline": "让想象力自由驰骋。",
   "copyright": "© {{year}} {{studioName}}。保留所有权利。",
-  "privacy": "{{game}}隐私政策"
+  "privacy": "{{game}}隐私政策",
+  "googlePlayTrademark": "Google Play and the Google Play logo are trademarks of Google LLC."
 }

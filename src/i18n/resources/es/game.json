@@ -9,8 +9,8 @@
     "menuAlt": "El menú principal de Magical Garden, con un alegre hada de flores sobre los modos de juego."
   },
   "status": {
-    "title": "Próximamente",
-    "subtitle": "en iOS y Android"
+    "title": "Ya disponible en Google Play.",
+    "subtitle": "Más adelante en iOS."
   },
   "stores": {
     "label": "Disponibilidad en tiendas: {{game}}",
@@ -18,7 +18,8 @@
     "livePrefix": "Consíguelo en",
     "pendingAria": "{{game}} en {{store}}: la página de la tienda aún no está disponible",
     "liveAria": "{{game}} en {{store}} (se abre en una pestaña nueva)",
-    "notice": "La página de {{game}} en {{store}} aún no está disponible. Agregaremos el enlace aquí en cuanto el juego esté listo."
+    "notice": "La página de {{game}} en {{store}} aún no está disponible. Agregaremos el enlace aquí en cuanto el juego esté listo.",
+    "googlePlayAlt": "Descargar en Google Play"
   },
   "features": {
     "label": "Qué esperar",

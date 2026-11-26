@@ -1,5 +1,6 @@
 {
   "tagline": "Donde la imaginación vuela libre.",
   "copyright": "© {{year}} {{studioName}}. Todos los derechos reservados.",
-  "privacy": "Política de privacidad de {{game}}"
+  "privacy": "Política de privacidad de {{game}}",
+  "googlePlayTrademark": "Google Play and the Google Play logo are trademarks of Google LLC."
 }

@@ -20,6 +20,7 @@ export function Footer({ sectionBase }: FooterProps) {
   const locale = isEnabledLocale(i18n.resolvedLanguage) ? i18n.resolvedLanguage : siteConfig.defaultLocale
   // Lazy initialiser: the year is read once per mount, not on every render.
   const [year] = useState(() => new Date().getFullYear())
+  const hasGooglePlay = Object.values(siteConfig.games).some((game) => game.storeUrls.android.trim() !== '')
   const hasSocial = getConfiguredSocialLinks().length > 0
 
   return (
@@ -58,6 +59,7 @@ export function Footer({ sectionBase }: FooterProps) {
           <a href={privacyPath(locale)}>{t('footer:privacy', { game: siteConfig.games.magicalGarden.name })}</a>
           <a href={fortunaPrivacyPath(locale)}>{t('footer:privacy', { game: siteConfig.games.littleFortuna.name })}</a>
         </div>
+        {hasGooglePlay ? <p className="site-footer__trademark">{t('footer:googlePlayTrademark')}</p> : null}
       </div>
     </footer>
   )

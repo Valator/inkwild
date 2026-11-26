@@ -39,7 +39,10 @@ export interface SiteConfig {
 export const siteConfig: SiteConfig = {
   studioName: 'InkWild Games',
   games: {
-    magicalGarden: { name: 'Magical Garden', storeUrls: { ios: '', android: '' } },
+    magicalGarden: {
+      name: 'Magical Garden',
+      storeUrls: { ios: '', android: 'https://play.google.com/store/apps/details?id=com.inkwildgames.magicalgarden' },
+    },
     littleFortuna: { name: 'Little Fortuna', storeUrls: { ios: '', android: '' } },
   },
   domain: 'https://inkwildgames.com',

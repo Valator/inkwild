@@ -239,17 +239,37 @@ describe('mobile menu', () => {
   })
 })
 
-describe('store badges and links without configured URLs', () => {
-  it('shows honest coming-soon states and no store links', () => {
+describe('store badges and links', () => {
+  const playUrl = 'https://play.google.com/store/apps/details?id=com.inkwildgames.magicalgarden'
+
+  it("links Magical Garden's live Google Play page with the official badge and keeps iOS honest", () => {
     renderApp()
-    expect(screen.getAllByText('Coming soon')).toHaveLength(2)
-    expect(screen.getAllByText('to iOS and Android')).toHaveLength(2)
-    expect(document.querySelector('a[href*="apps.apple.com"], a[href*="play.google.com"]')).toBeNull()
     const list = screen.getByRole('list', { name: 'Store availability: Magical Garden' })
-    expect(within(list).queryAllByRole('link')).toHaveLength(0)
+    const play = within(list).getByRole('link', { name: 'Magical Garden on Google Play (opens in a new tab)' })
+    expect(play).toHaveAttribute('href', playUrl)
+    expect(play).toHaveAttribute('target', '_blank')
+    expect(play).toHaveAttribute('rel', 'noopener noreferrer')
+    expect(within(play).getByRole('img', { name: 'Get it on Google Play' })).toBeInTheDocument()
+    expect(within(list).getAllByRole('link')).toHaveLength(1)
     const apple = within(list).getByRole('button', { name: "Magical Garden on App Store: the store listing isn't available yet" })
     expect(apple).toHaveAttribute('aria-disabled', 'true')
-    expect(within(list).getByRole('button', { name: /Google Play/ })).toBeInTheDocument()
+    expect(document.querySelector('a[href*="apps.apple.com"]')).toBeNull()
+  })
+
+  it.each([
+    ['en', 'Out now on Google Play.', 'Coming later to iOS.', 'Get it on Google Play'],
+    ['es', 'Ya disponible en Google Play.', 'Más adelante en iOS.', 'Descargar en Google Play'],
+    ['zh', '现已登陆 Google Play，', 'iOS 版即将推出。', '去商店下载 Google Play'],
+  ] as const)('replaces the coming-soon line for Magical Garden and localises the badge (%s)', (locale, title, subtitle, alt) => {
+    renderApp(locale)
+    expect(screen.getByText(title)).toBeInTheDocument()
+    expect(screen.getByText(subtitle)).toBeInTheDocument()
+    expect(screen.getByRole('img', { name: alt })).toHaveAttribute('src', expect.stringContaining(`google-play-badge-${locale}`))
+  })
+
+  it('shows the Google Play trademark line in the footer', () => {
+    renderApp('es')
+    expect(within(document.querySelector('footer')!).getByText('Google Play and the Google Play logo are trademarks of Google LLC.')).toBeInTheDocument()
   })
 
   it('lists each game\'s store badges under its own name', () => {

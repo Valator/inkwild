@@ -1,9 +1,16 @@
 import { useTranslation } from 'react-i18next'
 import { toSafeExternalUrl } from '../../config/links'
 import { siteConfig, type GameId } from '../../config/siteConfig'
+import { isEnabledLocale } from '../../i18n/locales'
 import { useAnnouncer } from '../Announcer/context'
 import { AppleIcon, GooglePlayIcon } from '../icons/BrandIcons'
+import googlePlayEn from '../../assets/badges/google-play-badge-en.png'
+import googlePlayEs from '../../assets/badges/google-play-badge-es.png'
+import googlePlayZh from '../../assets/badges/google-play-badge-zh.png'
 import './StoreButtons.css'
+
+/** Google's official, unmodified "Get it on Google Play" badges (en, es-419, zh-cn), 646 × 250. */
+const GOOGLE_PLAY_BADGES = { en: googlePlayEn, es: googlePlayEs, zh: googlePlayZh } as const
 
 interface StoreButtonsProps {
   /** Which game's listings to show. */
@@ -23,7 +30,8 @@ const STORES = [
  * that announces why — never a broken or invented link.
  */
 export function StoreButtons({ game: gameId = 'magicalGarden', urls = siteConfig.games[gameId].storeUrls }: StoreButtonsProps) {
-  const { t } = useTranslation('game')
+  const { t, i18n } = useTranslation('game')
+  const badgeLocale = isEnabledLocale(i18n.resolvedLanguage) ? i18n.resolvedLanguage : siteConfig.defaultLocale
   const { notify } = useAnnouncer()
   const game = siteConfig.games[gameId].name
 
@@ -40,6 +48,21 @@ export function StoreButtons({ game: gameId = 'magicalGarden', urls = siteConfig
             </span>
           </>
         )
+        if (id === 'android' && href) {
+          return (
+            <li key={id} className="store-buttons__play">
+              <a href={href} target="_blank" rel="noopener noreferrer" aria-label={t('stores.liveAria', { game, store: name })}>
+                <img
+                  className={`store-play-badge store-play-badge--${badgeLocale}`}
+                  src={GOOGLE_PLAY_BADGES[badgeLocale]}
+                  alt={t('stores.googlePlayAlt')}
+                  width={646}
+                  height={250}
+                />
+              </a>
+            </li>
+          )
+        }
         return (
           <li key={id}>
             {href ? (

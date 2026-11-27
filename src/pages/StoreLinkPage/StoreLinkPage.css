@@ -1,0 +1,32 @@
+.store-link {
+  padding-block: var(--space-8) var(--section-pad);
+  background:
+    radial-gradient(60% 40% at 50% 0%, color-mix(in srgb, var(--wild-forest) 55%, transparent), transparent 70%),
+    var(--ink-black);
+}
+
+.store-link__wrap {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-4);
+  max-inline-size: 40rem;
+  text-align: center;
+}
+
+.store-link__logo {
+  inline-size: min(20rem, 80%);
+  block-size: auto;
+}
+
+.store-link h1 {
+  font-size: var(--step-3);
+}
+
+.store-link p {
+  color: var(--text-muted);
+  font-size: var(--step-1);
+}
+
+.store-link .store-buttons {
+  justify-content: center;
+}

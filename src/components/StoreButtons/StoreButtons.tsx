@@ -17,6 +17,8 @@ interface StoreButtonsProps {
   game?: GameId
   /** Defaults to the game's `storeUrls` in `siteConfig`; overridable for tests and previews. */
   urls?: { ios: string; android: string }
+  /** Show only the stores that have a listing (for pages that are only about getting the game). */
+  hidePending?: boolean
 }
 
 const STORES = [
@@ -29,7 +31,7 @@ const STORES = [
  * Without a valid https URL a badge is an honest, non-navigating "coming soon" button
  * that announces why — never a broken or invented link.
  */
-export function StoreButtons({ game: gameId = 'magicalGarden', urls = siteConfig.games[gameId].storeUrls }: StoreButtonsProps) {
+export function StoreButtons({ game: gameId = 'magicalGarden', urls = siteConfig.games[gameId].storeUrls, hidePending = false }: StoreButtonsProps) {
   const { t, i18n } = useTranslation('game')
   const badgeLocale = isEnabledLocale(i18n.resolvedLanguage) ? i18n.resolvedLanguage : siteConfig.defaultLocale
   const { notify } = useAnnouncer()
@@ -39,6 +41,7 @@ export function StoreButtons({ game: gameId = 'magicalGarden', urls = siteConfig
     <ul className="store-buttons" aria-label={t('stores.label', { game })}>
       {STORES.map(({ id, name, Icon }) => {
         const href = toSafeExternalUrl(urls[id])
+        if (hidePending && !href) return null
         const inner = (
           <>
             <Icon className="store-badge__icon" />

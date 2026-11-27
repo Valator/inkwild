@@ -17,6 +17,8 @@ export default defineConfig({
         // Little Fortuna's own policy, likewise one file per locale (fortunaPrivacyPath).
         privacyFortuna: resolve(import.meta.dirname, 'privacy/little-fortuna/index.html'),
         privacyFortunaZh: resolve(import.meta.dirname, 'zh/privacy/little-fortuna/index.html'),
+        // Short store link: /magical-garden/ (Android redirects to Google Play, everyone else sees a badge page).
+        storeLink: resolve(import.meta.dirname, 'magical-garden/index.html'),
       },
     },
   },

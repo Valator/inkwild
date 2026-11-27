@@ -8,6 +8,7 @@ import type home from './resources/en/home.json'
 import type privacy from './resources/en/privacy.json'
 import type privacyFortuna from './resources/en/privacyFortuna.json'
 import type navigation from './resources/en/navigation.json'
+import type storeLink from './resources/en/storeLink.json'
 import type studio from './resources/en/studio.json'
 
 /** Typed keys: `t('game:tagline')` autocompletes and a typo fails `tsc`. English is the reference shape. */
@@ -25,6 +26,7 @@ declare module 'i18next' {
       footer: typeof footer
       privacy: typeof privacy
       privacyFortuna: typeof privacyFortuna
+      storeLink: typeof storeLink
     }
   }
 }

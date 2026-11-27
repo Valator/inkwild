@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#191820" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!--
+      Short store link: inkwildgames.com/magical-garden. Android goes straight to Google Play; everyone else
+      (computers, iPhone/iPad until there is an App Store listing) sees the page below. No analytics, no
+      cookies, no third-party scripts, no meta refresh.
+    -->
+    <title>Magical Garden: Match 3 Puzzle · InkWild Games</title>
+    <meta name="description" content="A cozy match-3 with no lives and no move limits." />
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href="https://inkwildgames.com/magical-garden/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="InkWild Games" />
+    <meta property="og:title" content="Magical Garden: Match 3 Puzzle · InkWild Games" />
+    <meta property="og:description" content="A cozy match-3 with no lives and no move limits." />
+    <meta property="og:url" content="https://inkwildgames.com/magical-garden/" />
+    <meta property="og:image" content="https://inkwildgames.com/og-image.jpg" />
+
+    <script>
+      // ── Set when the iOS version is live: the App Store URL of Magical Garden (a full https:// address).
+      //    iPhone and iPad (and iPadOS in desktop mode) then go there instead of seeing this page, and the
+      //    page shows both badges. Also set `games.magicalGarden.storeUrls.ios` in src/config/siteConfig.ts.
+      const APP_STORE_URL = null
+
+      const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.inkwildgames.magicalgarden'
+
+      try {
+        const ua = navigator.userAgent || ''
+        const isIos = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)
+        const target = /Android/i.test(ua) ? PLAY_STORE_URL : isIos && APP_STORE_URL ? APP_STORE_URL : null
+        // replace(), not assign(): Back must not land on this redirect page again.
+        if (target) window.location.replace(target)
+      } catch (error) {
+        // Stay on the page; the badge below is a plain link.
+      }
+    </script>
+    <style>
+      /* Only the no-script fallback in #root uses this; the React page brings its own styles. */
+      body { margin: 0; background: #191820; color: #f4ecdc; font-family: system-ui, sans-serif; }
+      .fallback { display: grid; justify-items: center; gap: 1rem; padding: 4rem 1.5rem; text-align: center; }
+      .fallback h1 { margin: 0; font-size: 1.75rem; }
+      .fallback p { margin: 0; }
+      .fallback img { display: block; width: 12rem; height: auto; }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <main class="fallback">
+        <h1>Magical Garden: Match 3 Puzzle</h1>
+        <p>A cozy match-3 with no lives and no move limits.</p>
+        <a href="https://play.google.com/store/apps/details?id=com.inkwildgames.magicalgarden">
+          <img src="/src/assets/badges/google-play-badge-en.png" alt="Get it on Google Play" width="646" height="250" />
+        </a>
+      </main>
+    </div>
+    <script type="module" src="/src/storeLink.tsx"></script>
+  </body>
+</html>

@@ -24,9 +24,9 @@ function renderFortuna(locale: LocaleCode) {
 }
 
 describe.each([
-  ['en', 'Privacy Policy', 'Last updated: November 15, 2026', 'Device statistics.'],
-  ['es', 'Política de privacidad', 'Última actualización: 15 de noviembre de 2026', 'Estadísticas del dispositivo.'],
-  ['zh', '隐私政策', '最后更新：2026年11月15日', '设备统计信息。'],
+  ['en', 'Privacy Policy', 'Last updated: November 29, 2026', 'Device statistics.'],
+  ['es', 'Política de privacidad', 'Última actualización: 29 de noviembre de 2026', 'Estadísticas del dispositivo.'],
+  ['zh', '隐私政策', '最后更新：2026年11月29日', '设备统计信息。'],
 ] as const)("Little Fortuna's privacy page in %s", (locale, title, updated, engineLabel) => {
   it('has one h1, the update date and a heading for every section', () => {
     renderFortuna(locale)

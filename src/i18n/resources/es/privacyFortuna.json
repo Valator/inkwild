@@ -20,7 +20,7 @@
     },
     "id": {
       "label": "ID de jugador anónimo.",
-      "text": "Al abrir el juego por primera vez, inicias sesión de forma anónima mediante Unity Authentication (parte de Unity Gaming Services). El ID es un código aleatorio que se guarda en tu dispositivo. No está vinculado a tu nombre, correo ni teléfono, salvo que decidas vincular Google Play Juegos (ver más abajo)."
+      "text": "Al abrir el juego por primera vez, inicias sesión de forma anónima mediante Unity Authentication (parte de Unity Gaming Services). El ID es un código aleatorio que se guarda en tu dispositivo. No está vinculado a tu nombre, correo ni teléfono, salvo que uses Google Play Juegos (ver más abajo)."
     },
     "leaderboard": {
       "label": "Clasificación (carreras más largas).",
@@ -28,7 +28,7 @@
     },
     "playgames": {
       "label": "Google Play Juegos (Android, opcional).",
-      "text": "Si decides iniciar sesión con Google Play Juegos, tu ID de jugador de Play Juegos se vincula a tu ID de jugador anónimo en Unity Authentication, para que tu lugar en la clasificación te siga a un teléfono nuevo; Unity recibe el ID de jugador de Play Juegos, nunca tu correo. El juego también publica tus distancias en una clasificación de Google Play Juegos, que Google muestra con el nombre y la foto de tu perfil de Play Juegos, donde otros jugadores pueden verlas según tu configuración de Play Juegos; Google trata esta información según su propia política de privacidad. El juego no usa las partidas guardadas de Play Juegos. Aparte de tu nombre de jugador de Play Juegos, que el juego puede usar como tu nombre en la clasificación, no recibe tu correo, tu nombre real ni tu foto de perfil."
+      "text": "Mientras tengas la sesión iniciada en Google Play Juegos, tu ID de jugador de Play Juegos también se vincula a tu ID de jugador anónimo en Unity Authentication, para que tu lugar en la clasificación te siga a un teléfono nuevo o a otro dispositivo; Unity recibe el ID de jugador de Play Juegos, nunca tu correo. El juego también publica tus distancias en una clasificación de Google Play Juegos, que Google muestra con el nombre y la foto de tu perfil de Play Juegos, donde otros jugadores pueden verlas según tu configuración de Play Juegos; Google trata esta información según su propia política de privacidad. El juego no usa las partidas guardadas de Play Juegos. Aparte de tu nombre de jugador de Play Juegos, que el juego puede usar como tu nombre en la clasificación, no recibe tu correo, tu nombre real ni tu foto de perfil."
     },
     "ads": {
       "label": "Datos de publicidad.",
@@ -95,7 +95,7 @@
     "li3": "Para verificar con la tienda si tienes Quitar anuncios.",
     "li4": "En Android, para saber si hay una actualización obligatoria.",
     "li5": "Para mostrar tu nombre y tu carrera más larga en la clasificación, y para comprobar que una carrera era posible antes de publicarla.",
-    "li6": "En Android, si inicias sesión con Google Play Juegos, para que conserves tu lugar en la clasificación en un teléfono nuevo y para publicar tus distancias en su clasificación."
+    "li6": "En Android, si inicias sesión con Google Play Juegos, para que conserves tu lugar en la clasificación en un teléfono nuevo o en otro dispositivo, y para publicar tus distancias en su clasificación."
   },
   "choices": {
     "title": "Tus opciones",

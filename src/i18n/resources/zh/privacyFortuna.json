@@ -20,7 +20,7 @@
     },
     "id": {
       "label": "匿名玩家 ID。",
-      "text": "你第一次打开游戏时，游戏会通过 Unity Authentication（属于 Unity Gaming Services）为你匿名登录。该 ID 是保存在你设备上的随机代码，除非你选择关联 Google Play Games（见下文），否则它不会与你的姓名、邮箱或手机号关联。"
+      "text": "你第一次打开游戏时，游戏会通过 Unity Authentication（属于 Unity Gaming Services）为你匿名登录。该 ID 是保存在你设备上的随机代码，除非你使用 Google Play Games（见下文），否则它不会与你的姓名、邮箱或手机号关联。"
     },
     "leaderboard": {
       "label": "排行榜（最长奔跑）。",
@@ -28,7 +28,7 @@
     },
     "playgames": {
       "label": "Google Play Games（Android，可选）。",
-      "text": "如果你选择使用 Google Play Games 登录，你的 Play Games 玩家 ID 会在 Unity Authentication 中与你的匿名玩家 ID 关联，这样你在排行榜上的名次就能随你转到新手机；Unity 会收到 Play Games 玩家 ID，但绝不会收到你的邮箱地址。游戏还会将你的距离发布到 Google Play Games 的排行榜；Google 会连同你的 Play Games 个人资料名称和头像一起展示，其他玩家能否看到取决于你的 Play Games 设置；Google 依据其自身的隐私政策处理这些信息。游戏不使用 Play Games 的云存档。除了你的 Play Games 玩家名称（游戏可将其用作你的排行榜名称）外，游戏不会收到你的邮箱地址、真实姓名或头像。"
+      "text": "登录 Google Play Games 期间，你的 Play Games 玩家 ID 还会在 Unity Authentication 中与你的匿名玩家 ID 关联，这样你在排行榜上的名次就能随你转到新手机或其他设备；Unity 会收到 Play Games 玩家 ID，但绝不会收到你的邮箱地址。游戏还会将你的距离发布到 Google Play Games 的排行榜；Google 会连同你的 Play Games 个人资料名称和头像一起展示，其他玩家能否看到取决于你的 Play Games 设置；Google 依据其自身的隐私政策处理这些信息。游戏不使用 Play Games 的云存档。除了你的 Play Games 玩家名称（游戏可将其用作你的排行榜名称）外，游戏不会收到你的邮箱地址、真实姓名或头像。"
     },
     "ads": {
       "label": "广告数据。",
@@ -95,7 +95,7 @@
     "li3": "向商店确认你是否拥有\"移除广告\"。",
     "li4": "在 Android 上，检查是否有必须安装的更新。",
     "li5": "在排行榜上展示你的名称和最长一次奔跑，并在发布前核验这次奔跑是否可能完成。",
-    "li6": "在 Android 上，如果你使用 Google Play Games 登录，则在你换新手机时保留你在排行榜上的名次，并将你的距离发布到它的排行榜。"
+    "li6": "在 Android 上，如果你使用 Google Play Games 登录，则在你换新手机或使用其他设备时保留你在排行榜上的名次，并将你的距离发布到它的排行榜。"
   },
   "choices": {
     "title": "你的选择",

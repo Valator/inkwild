@@ -20,7 +20,7 @@
     },
     "id": {
       "label": "Anonymous player ID.",
-      "text": "When you first open the game it signs you in anonymously through Unity Authentication (part of Unity Gaming Services). The ID is a random code kept on your device. It is not linked to your name, email, or phone, unless you choose to link Google Play Games (see below)."
+      "text": "When you first open the game it signs you in anonymously through Unity Authentication (part of Unity Gaming Services). The ID is a random code kept on your device. It is not linked to your name, email, or phone, unless you use Google Play Games (see below)."
     },
     "leaderboard": {
       "label": "Leaderboard (longest runs).",
@@ -28,7 +28,7 @@
     },
     "playgames": {
       "label": "Google Play Games (Android, optional).",
-      "text": "If you choose to sign in with Google Play Games, your Play Games player ID is linked to your anonymous player ID in Unity Authentication, so your place on the leaderboard follows you to a new phone; Unity receives the Play Games player ID, never your email address. The game also posts your distances to a Google Play Games leaderboard, which Google shows with your Play Games profile name and picture, where other players may see them depending on your Play Games settings; Google handles this under its own privacy policy. The game does not use Play Games saved games. Apart from your Play Games gamer name, which the game can use as your leaderboard name, it does not receive your email address, real name, or profile picture."
+      "text": "While you are signed in with Google Play Games, your Play Games player ID is also linked to your anonymous player ID in Unity Authentication, so your place on the leaderboard follows you to a new phone or another device; Unity receives the Play Games player ID, never your email address. The game also posts your distances to a Google Play Games leaderboard, which Google shows with your Play Games profile name and picture, where other players may see them depending on your Play Games settings; Google handles this under its own privacy policy. The game does not use Play Games saved games. Apart from your Play Games gamer name, which the game can use as your leaderboard name, it does not receive your email address, real name, or profile picture."
     },
     "ads": {
       "label": "Advertising data.",
@@ -95,7 +95,7 @@
     "li3": "To check with the store whether you own Remove Ads.",
     "li4": "On Android, to check whether a required update is available.",
     "li5": "To show your name and longest run on the leaderboard, and to check that a run was possible before it is posted.",
-    "li6": "On Android, if you sign in with Google Play Games, to keep your place on the leaderboard when you get a new phone and to post your distances to its leaderboard."
+    "li6": "On Android, if you sign in with Google Play Games, to keep your place on the leaderboard when you get a new phone or use another device, and to post your distances to its leaderboard."
   },
   "choices": {
     "title": "Your choices",

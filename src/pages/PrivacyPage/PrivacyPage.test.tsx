@@ -24,9 +24,9 @@ function renderPrivacy(locale: LocaleCode) {
 }
 
 describe.each([
-  ['en', 'Privacy Policy', 'Last updated: November 10, 2026'],
-  ['es', 'Política de privacidad', 'Última actualización: 10 de noviembre de 2026'],
-  ['zh', '隐私政策', '最后更新：2026年11月10日'],
+  ['en', 'Privacy Policy', 'Last updated: November 29, 2026'],
+  ['es', 'Política de privacidad', 'Última actualización: 29 de noviembre de 2026'],
+  ['zh', '隐私政策', '最后更新：2026年11月29日'],
 ] as const)('privacy page in %s', (locale, title, updated) => {
   it('has one h1, the update date and a heading for every section', () => {
     renderPrivacy(locale)

@@ -129,7 +129,7 @@ describe('Little Fortuna policy URLs', () => {
       </I18nextProvider>,
     )
     expect(screen.getByText('Magical Garden and inkwildgames.com')).toBeInTheDocument()
-    expect(screen.getByText('Last updated: November 10, 2026')).toBeInTheDocument()
+    expect(screen.getByText('Last updated: November 29, 2026')).toBeInTheDocument()
     expect(within(document.body).getAllByRole('heading', { level: 2 }).length).toBeGreaterThanOrEqual(15)
   })
 })

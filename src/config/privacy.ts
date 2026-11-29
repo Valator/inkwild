@@ -2,7 +2,7 @@ import { siteConfig } from './siteConfig'
 import type { LocaleCode } from '../i18n/locales'
 
 /** ISO date the privacy policy was last updated. Bump it whenever the policy text changes. */
-export const PRIVACY_LAST_UPDATED = '2026-11-10'
+export const PRIVACY_LAST_UPDATED = '2026-11-29'
 
 /** ISO date Little Fortuna's policy was last updated (the day it was first published). Bump it whenever its text changes. */
 export const FORTUNA_PRIVACY_LAST_UPDATED = '2026-11-15'

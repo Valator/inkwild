@@ -16,7 +16,7 @@
     "intro": "Magical Garden no te pide correo electrónico, nombre real ni contraseña. Esto es todo lo que trata:",
     "id": {
       "label": "ID de jugador anónimo.",
-      "text": "Al abrir el juego, inicias sesión de forma anónima mediante Unity Authentication. El ID es un código aleatorio que se guarda en tu dispositivo. No está vinculado a tu nombre, correo ni teléfono, salvo que decidas vincular Google Play Juegos (ver más abajo)."
+      "text": "Al abrir el juego, inicias sesión de forma anónima mediante Unity Authentication. El ID es un código aleatorio que se guarda en tu dispositivo. No está vinculado a tu nombre, correo ni teléfono, salvo que uses Google Play Juegos (ver más abajo)."
     },
     "progress": {
       "label": "Progreso del juego.",
@@ -28,7 +28,7 @@
     },
     "playgames": {
       "label": "Google Play Juegos (Android, opcional).",
-      "text": "Si usas Google Play Juegos en tu teléfono, puede iniciar tu sesión en el juego automáticamente al abrirlo. Mientras tengas la sesión iniciada, el juego envía a Google los logros que consigues y tus puntuaciones de Ladder. Google los muestra, junto con el nombre y la foto de tu perfil de Play Juegos, en Google Play Juegos, donde otros jugadores pueden verlos según tu configuración de Play Juegos; Google trata esta información según su propia política de privacidad. Si además pulsas Entrar en Cuenta, en Ajustes (Settings), tu cuenta de Play Juegos se vincula al ID de jugador anónimo del juego en Unity Authentication, para que tu progreso pueda restaurarse en un teléfono nuevo. Unity recibe entonces tu ID de jugador de Play Juegos, nunca tu correo. El juego recibe tu nombre de jugador de Play Juegos y, salvo que hayas escrito tu propio nombre de Ladder en Ajustes, lo usa como tu nombre de Ladder: se envía a Unity (Authentication y Leaderboards) y se muestra a otros jugadores en la clasificación de Ladder junto con tu mejor puntuación. El juego no recibe tu correo, tu nombre real ni tu foto de perfil."
+      "text": "Si usas Google Play Juegos en tu teléfono, puede iniciar tu sesión en el juego automáticamente al abrirlo. Mientras tengas la sesión iniciada, el juego envía a Google los logros que consigues y tus puntuaciones de Ladder. Google los muestra, junto con el nombre y la foto de tu perfil de Play Juegos, en Google Play Juegos, donde otros jugadores pueden verlos según tu configuración de Play Juegos; Google trata esta información según su propia política de privacidad. Mientras tengas la sesión iniciada, tu cuenta de Play Juegos también se vincula al ID de jugador anónimo del juego en Unity Authentication, para que tu progreso pueda restaurarse en un teléfono nuevo o en otro dispositivo; si no has iniciado sesión en Play Juegos, pulsar Entrar en Cuenta, en Ajustes (Settings), hace lo mismo. Unity recibe entonces tu ID de jugador de Play Juegos, nunca tu correo. El juego recibe tu nombre de jugador de Play Juegos y, salvo que hayas escrito tu propio nombre de Ladder en Ajustes, lo usa como tu nombre de Ladder: se envía a Unity (Authentication y Leaderboards) y se muestra a otros jugadores en la clasificación de Ladder junto con tu mejor puntuación. El juego no recibe tu correo, tu nombre real ni tu foto de perfil."
     },
     "stats": {
       "label": "Estadísticas anónimas de juego (solo si lo permites).",
@@ -98,7 +98,7 @@
     "li2": "Para entender dónde se atoran los jugadores y así equilibrar los niveles y corregir problemas, con las estadísticas anónimas que permitiste.",
     "li3": "Para detectar y corregir errores, y mantener el juego funcionando y seguro.",
     "li4": "Para mostrar anuncios y desbloquear el juego sin anuncios si compras Remove Ads.",
-    "li5": "Para mostrar tus logros y puntuaciones de Ladder en Google Play Juegos, para usar tu nombre de jugador de Play Juegos como tu nombre de Ladder salvo que elijas uno propio y, si inicias sesión, para restaurar tu progreso en un teléfono nuevo."
+    "li5": "Para mostrar tus logros y puntuaciones de Ladder en Google Play Juegos, para usar tu nombre de jugador de Play Juegos como tu nombre de Ladder salvo que elijas uno propio, y para restaurar tu progreso en un teléfono nuevo o en otro dispositivo."
   },
   "choices": {
     "title": "Tus opciones",

@@ -65,7 +65,7 @@ describe.each([
     const main = screen.getByRole('main').textContent ?? ''
     expect(main).toMatch(/Unity Analytics/)
     expect(main).toMatch(/Allow|Permitir|允许/)
-    expect(main).toMatch(/Delete my board data|Borrar mis datos de la tabla|删除我的榜单数据/)
+    expect(main).toMatch(/Worldwide board > Delete my data|Tabla mundial > Borrar mis datos|全球榜单 > 删除我的数据/)
     expect(main).toMatch(/Share|Compartir|分享/)
     expect(main).not.toMatch(/no play statistics, and|no tiene cuentas propias ni estadísticas/)
   })

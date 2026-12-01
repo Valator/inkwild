@@ -114,7 +114,7 @@
     "li5": "Nombre en la clasificación: puedes cambiarlo cuando quieras en Ajustes, en Jugador (de 3 a 16 letras o cifras). El nombre que escribas sustituye al nombre generado y a tu nombre de jugador de Play Juegos, y el nombre nuevo se muestra en la clasificación. No uses tu nombre real.",
     "board": {
       "label": "Borrar tus datos de la tabla.",
-      "text": "Ajustes > Borrar mis datos de la tabla elimina tu nombre, tu identificador de jugador y tu carrera más larga de la tabla mundial. Si ya no tienes el juego, escribe a inkwildgames@gmail.com."
+      "text": "En el juego, Opciones > Jugador > Tabla mundial > Borrar mis datos quita tu nombre, tu identificador de jugador y tu carrera más larga de la tabla mundial. Si ya no tienes el juego, escribe a inkwildgames@gmail.com."
     }
   },
   "providers": {

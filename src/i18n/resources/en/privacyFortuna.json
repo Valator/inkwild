@@ -114,7 +114,7 @@
     "li5": "Leaderboard name: you can change it at any time in Settings, under Player (3 to 16 letters or digits). The name you type replaces the generated name and your Play Games gamer name, and the new name is shown on the leaderboard. Please do not use your real name.",
     "board": {
       "label": "Deleting your board data.",
-      "text": "Settings > Delete my board data removes your name, your player id and your longest run from the worldwide board. If you no longer have the game, write to inkwildgames@gmail.com."
+      "text": "In the game, Settings > Player > Worldwide board > Delete my data removes your name, your player id and your longest run from the worldwide board. If you no longer have the game, write to inkwildgames@gmail.com."
     }
   },
   "providers": {

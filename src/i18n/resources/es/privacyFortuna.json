@@ -24,7 +24,7 @@
     },
     "leaderboard": {
       "label": "Clasificación (carreras más largas).",
-      "text": "El juego envía a Unity Gaming Services (Leaderboards y Cloud Code), vinculados a tu ID de jugador anónimo, tu nombre en la clasificación, la distancia de tu carrera más larga en metros y cuánto duró esa carrera, en segundos. Tu nombre en la clasificación es uno que escribes en Ajustes (de 3 a 16 letras o cifras). Mientras no lo hagas, es tu nombre de jugador de Play Juegos si inicias sesión con Google Play Juegos y, si no, un nombre que el juego inventa, como «Thief1234». No uses tu nombre real. El nombre y la distancia se muestran públicamente a otros jugadores en la clasificación. El tiempo de la carrera no se muestra: nuestro servidor lo usa solo para comprobar que la carrera era posible antes de publicarla. Las entradas se guardan mientras exista la clasificación; escríbenos (consulta más abajo) para que eliminemos la tuya."
+      "text": "El juego envía a Unity Gaming Services (Leaderboards y Cloud Code), vinculados a tu ID de jugador anónimo, tu nombre en la clasificación, la distancia de tu carrera más larga en metros y cuánto duró esa carrera, en segundos. Tu nombre en la clasificación es uno que escribes en Opciones (de 3 a 16 letras o cifras). Mientras no lo hagas, es tu nombre de jugador de Play Juegos si inicias sesión con Google Play Juegos y, si no, un nombre que el juego inventa, como «Thief1234». No uses tu nombre real. El nombre y la distancia se muestran públicamente a otros jugadores en la clasificación. El tiempo de la carrera no se muestra: nuestro servidor lo usa solo para comprobar que la carrera era posible antes de publicarla. Las entradas se guardan mientras exista la clasificación; escríbenos (consulta más abajo) para que eliminemos la tuya."
     },
     "playgames": {
       "label": "Google Play Juegos (Android, opcional).",
@@ -32,7 +32,7 @@
     },
     "analytics": {
       "label": "Medir cómo se juega (solo si eliges Permitir).",
-      "text": "Al abrir el juego por primera vez, pregunta si puede medir cómo se juega. Si eliges Permitir, Unity Analytics recibe: cuándo empieza y termina una carrera (el modo, la distancia, el tiempo, las monedas, cómo terminó, las veces que reviviste y tu Rango de Ladrona); cuándo se muestra, se completa o se omite un consejo; y, cuando algo falla, el tipo de error y el lugar del código del juego donde ocurrió, nunca un mensaje, un nombre ni un identificador. Unity también registra sus propios eventos estándar (un jugador nuevo, el inicio, el fin y la duración de una sesión) con el modelo del dispositivo, la versión del sistema y el país. Puedes cambiar tu respuesta cuando quieras en Ajustes. Si eliges No permitir, nada de esto se envía."
+      "text": "Al abrir el juego por primera vez, pregunta si puede medir cómo se juega. Si eliges Permitir, Unity Analytics recibe: cuándo empieza y termina una carrera (el modo, la distancia, el tiempo, las monedas, cómo terminó, las veces que reviviste y tu Rango de Ladrona); cuándo se muestra, se completa o se omite un consejo; y, cuando algo falla, el tipo de error y el lugar del código del juego donde ocurrió, nunca un mensaje, un nombre ni un identificador. Unity también registra sus propios eventos estándar (un jugador nuevo, el inicio, el fin y la duración de una sesión) con el modelo del dispositivo, la versión del sistema y el país. Puedes cambiar tu respuesta cuando quieras en Opciones. Si eliges No permitir, nada de esto se envía."
     },
     "ads": {
       "label": "Datos de publicidad.",
@@ -64,7 +64,7 @@
     "intro": "Little Fortuna contiene anuncios. El proveedor es Google AdMob (el SDK de Google Mobile Ads), y los anuncios los sirven Google y sus socios publicitarios. Hay dos tipos: anuncios de pantalla completa (intersticiales) entre carreras y anuncios opcionales con recompensa. No hay anuncios de banner.",
     "when": {
       "label": "Cuándo aparecen.",
-      "text": "Los anuncios de pantalla completa solo aparecen después de terminar una carrera, cuando sales de la pantalla de resultados para volver a correr o para ir al menú. No ves ninguno en tus primeras 10 carreras terminadas; después, como máximo uno cada 3 a 5 carreras terminadas, y nunca a menos de 30 segundos de otro anuncio. No se muestra nada mientras corres, al iniciar, en los menús ni en Ajustes."
+      "text": "Los anuncios de pantalla completa solo aparecen después de terminar una carrera, cuando sales de la pantalla de resultados para volver a correr o para ir al menú. No ves ninguno en tus primeras 10 carreras terminadas; después, como máximo uno cada 3 a 5 carreras terminadas, y nunca a menos de 30 segundos de otro anuncio. No se muestra nada mientras corres, al iniciar, en los menús ni en Opciones."
     },
     "rewarded": {
       "label": "Anuncios opcionales con recompensa.",
@@ -81,7 +81,7 @@
     },
     "choices": {
       "label": "Tus opciones.",
-      "text": "En el Espacio Económico Europeo, el Reino Unido y Suiza, un formulario de consentimiento de Google te pide tu decisión, y el botón Privacidad de anuncios en Ajustes te permite cambiarla en cualquier momento. En iPhone, el sistema te pregunta si el juego puede rastrearte antes de mostrar anuncios. En cualquier teléfono también puedes restablecer o limitar el identificador de publicidad en los ajustes del teléfono."
+      "text": "En el Espacio Económico Europeo, el Reino Unido y Suiza, un formulario de consentimiento de Google te pide tu decisión, y el botón Privacidad de anuncios en Opciones te permite cambiarla en cualquier momento. En iPhone, el sistema te pregunta si el juego puede rastrearte antes de mostrar anuncios. En cualquier teléfono también puedes restablecer o limitar el identificador de publicidad en los ajustes del teléfono."
     },
     "learn": {
       "intro": "Más información:",
@@ -94,7 +94,7 @@
     "intro": "Little Fortuna es gratis. El oro solo se gana jugando y nunca se vende. El juego ofrece una compra única y opcional: Quitar anuncios.",
     "pay": "Pagas a través de Google Play o la App Store de Apple, que manejan tu pago. El juego nunca ve los datos de tu tarjeta.",
     "effect": "Quitar anuncios desactiva todos los anuncios para siempre, y recibes Escapa y el oro duplicado sin ver un anuncio. No cambia nada más del juego.",
-    "restore": "No tenemos un sistema de cuentas propio. Si cambias de teléfono, la compra se restaura desde la tienda; también puedes tocar Restaurar compras en Ajustes. El juego guarda una copia en tu teléfono para funcionar sin conexión."
+    "restore": "No tenemos un sistema de cuentas propio. Si cambias de teléfono, la compra se restaura desde la tienda; también puedes tocar Restaurar compras en Opciones. El juego guarda una copia en tu teléfono para funcionar sin conexión."
   },
   "use": {
     "title": "Cómo usamos la información",
@@ -107,11 +107,11 @@
   },
   "choices": {
     "title": "Tus opciones",
-    "li1": "Anuncios: cambia tu consentimiento con el botón Privacidad de anuncios en Ajustes (donde se muestra un formulario de consentimiento), o restablece o limita el identificador de publicidad en los ajustes del teléfono. En iPhone puedes cambiar si el juego puede rastrearte en los Ajustes del teléfono. Comprar Quitar anuncios desactiva todos los anuncios.",
+    "li1": "Anuncios: cambia tu consentimiento con el botón Privacidad de anuncios en Opciones (donde se muestra un formulario de consentimiento), o restablece o limita el identificador de publicidad en los ajustes del teléfono. En iPhone puedes cambiar si el juego puede rastrearte en los Ajustes del teléfono. Comprar Quitar anuncios desactiva todos los anuncios.",
     "li2": "Jugar sin conexión: el juego funciona sin internet. Los anuncios, la compra y la búsqueda de actualizaciones necesitan conexión.",
     "li3": "Borrar datos: al desinstalar el juego se borra todo lo que guardó en tu teléfono. Para pedirnos que eliminemos tu entrada de la clasificación, escríbenos (consulta más abajo); como tu ID de jugador es anónimo, es posible que te pidamos datos como tu nombre en la clasificación y fechas aproximadas para poder localizar tus registros. Google y las tiendas conservan sus propios registros según sus políticas.",
     "li4": "Google Play Juegos: puedes cerrar la sesión de Google Play Juegos o cambiar quién ve tu perfil en la configuración de Google Play Juegos; los datos de Play Juegos se administran en tu propio perfil de Play Juegos. Para desvincular tu lugar en la clasificación de tu cuenta de Play Juegos, contáctanos.",
-    "li5": "Nombre en la clasificación: puedes cambiarlo cuando quieras en Ajustes, en Jugador (de 3 a 16 letras o cifras). El nombre que escribas sustituye al nombre generado y a tu nombre de jugador de Play Juegos, y el nombre nuevo se muestra en la clasificación. No uses tu nombre real.",
+    "li5": "Nombre en la clasificación: puedes cambiarlo cuando quieras en Opciones, en Jugador (de 3 a 16 letras o cifras). El nombre que escribas sustituye al nombre generado y a tu nombre de jugador de Play Juegos, y el nombre nuevo se muestra en la clasificación. No uses tu nombre real.",
     "board": {
       "label": "Borrar tus datos de la tabla.",
       "text": "En el juego, Opciones > Jugador > Tabla mundial > Borrar mis datos quita tu nombre, tu identificador de jugador y tu carrera más larga de la tabla mundial. Si ya no tienes el juego, escribe a inkwildgames@gmail.com."

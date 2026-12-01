@@ -24,9 +24,9 @@ function renderFortuna(locale: LocaleCode) {
 }
 
 describe.each([
-  ['en', 'Privacy Policy', 'Last updated: November 29, 2026', 'Device statistics.'],
-  ['es', 'Política de privacidad', 'Última actualización: 29 de noviembre de 2026', 'Estadísticas del dispositivo.'],
-  ['zh', '隐私政策', '最后更新：2026年11月29日', '设备统计信息。'],
+  ['en', 'Privacy Policy', 'Last updated: December 1, 2026', 'Device statistics.'],
+  ['es', 'Política de privacidad', 'Última actualización: 1 de diciembre de 2026', 'Estadísticas del dispositivo.'],
+  ['zh', '隐私政策', '最后更新：2026年12月1日', '设备统计信息。'],
 ] as const)("Little Fortuna's privacy page in %s", (locale, title, updated, engineLabel) => {
   it('has one h1, the update date and a heading for every section', () => {
     renderFortuna(locale)
@@ -58,6 +58,16 @@ describe.each([
     expect(main).toMatch(/Google Play (Games|Juegos)/)
     expect(main).not.toMatch(/Ladder/)
     expect(screen.getAllByRole('list').length).toBeGreaterThan(3)
+  })
+
+  it('describes opt-in play measurement, deleting board data and sharing, and no longer claims there are no play statistics', () => {
+    renderFortuna(locale)
+    const main = screen.getByRole('main').textContent ?? ''
+    expect(main).toMatch(/Unity Analytics/)
+    expect(main).toMatch(/Allow|Permitir|允许/)
+    expect(main).toMatch(/Delete my board data|Borrar mis datos de la tabla|删除我的榜单数据/)
+    expect(main).toMatch(/Share|Compartir|分享/)
+    expect(main).not.toMatch(/no play statistics, and|no tiene cuentas propias ni estadísticas/)
   })
 
   it('keeps the Unity device statistics paragraph', () => {

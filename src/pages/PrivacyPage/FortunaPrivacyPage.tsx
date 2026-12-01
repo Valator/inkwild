@@ -36,6 +36,12 @@ export function FortunaPrivacyPage() {
             <strong>{t('collect.updates.label')}</strong> {t('collect.updates.text')}
           </li>
           <li>
+            <strong>{t('collect.analytics.label')}</strong> {t('collect.analytics.text')}
+          </li>
+          <li>
+            <strong>{t('collect.share.label')}</strong> {t('collect.share.text')}
+          </li>
+          <li>
             <strong>{t('collect.engine.label')}</strong> {t('collect.engine.text')}
           </li>
         </ul>
@@ -99,6 +105,9 @@ export function FortunaPrivacyPage() {
           <li>{t('choices.li2')}</li>
           <li>{t('choices.li3')}</li>
           <li>{t('choices.li4')}</li>
+          <li>
+            <strong>{t('choices.board.label')}</strong> {t('choices.board.text')}
+          </li>
           <li>{t('choices.li5')}</li>
         </ul>
       </PolicySection>

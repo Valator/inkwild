@@ -5,7 +5,7 @@ import type { LocaleCode } from '../i18n/locales'
 export const PRIVACY_LAST_UPDATED = '2026-11-29'
 
 /** ISO date Little Fortuna's policy was last updated (the day it was first published). Bump it whenever its text changes. */
-export const FORTUNA_PRIVACY_LAST_UPDATED = '2026-11-29'
+export const FORTUNA_PRIVACY_LAST_UPDATED = '2026-12-01'
 
 /** Path of the default-language policy page — the public URL to give to the App Store and Google Play. */
 export const PRIVACY_PATH = '/privacy/'

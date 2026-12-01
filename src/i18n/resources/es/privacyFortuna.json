@@ -8,12 +8,12 @@
   "updated": "Última actualización: {{date}}",
   "summary": {
     "title": "En pocas palabras",
-    "text": "Little Fortuna no tiene cuentas propias ni estadísticas de juego, y tu progreso se queda en tu teléfono. Tiene una clasificación mundial de las carreras más largas: te da un ID de jugador anónimo y aleatorio, y muestra a otros jugadores el nombre que elijas y tu carrera más larga. En Android puedes elegir iniciar sesión con Google Play Juegos para que tu lugar en la clasificación te siga a un teléfono nuevo. El juego contiene anuncios de Google AdMob, que recopilan información para mostrarlos y medirlos, y ofrece una compra única y opcional que quita todos los anuncios."
+    "text": "Little Fortuna no tiene cuentas propias, mide cómo se juega solo si eliges Permitir y guarda tu progreso en tu teléfono. Tiene una clasificación mundial de las carreras más largas: te da un ID de jugador anónimo y aleatorio, y muestra a otros jugadores el nombre que elijas y tu carrera más larga. En Android puedes elegir iniciar sesión con Google Play Juegos para que tu lugar en la clasificación te siga a un teléfono nuevo. El juego contiene anuncios de Google AdMob, que recopilan información para mostrarlos y medirlos, y ofrece una compra única y opcional que quita todos los anuncios."
   },
   "intro": "Esta política explica qué información maneja Little Fortuna: Thief & Tumble (el \"juego\"), por qué y qué opciones tienes. \"Nosotros\" se refiere a InkWild Games, el estudio independiente que hace el juego.",
   "collect": {
     "title": "Qué maneja el juego",
-    "intro": "Little Fortuna no te pide correo electrónico, nombre real ni contraseña, y, aparte de tu entrada en la clasificación, no nos envía nada sobre cómo juegas. Esto es todo lo que maneja:",
+    "intro": "Little Fortuna no te pide correo electrónico, nombre real ni contraseña, y, aparte de tu entrada en la clasificación y de la medición de juego que puedes permitir (más abajo), no nos envía nada sobre cómo juegas. Esto es todo lo que maneja:",
     "device": {
       "label": "Solo en tu dispositivo.",
       "text": "Tu oro, tu mejor distancia y el número de carreras terminadas; tus mejoras, tu rango de ladrona, los encargos del gremio y el calendario del golpe diario; tus herramientas, atuendos y tesoros; los peligros que ya conociste; un registro de tu mejor carrera, para que puedas competir contra ella; qué consejos ya viste; tus ajustes de música, efectos, vibración, Modo calma e idioma; cuándo viste el último anuncio, para espaciarlos; y si tienes Quitar anuncios, para que el juego funcione sin conexión. Salvo tu entrada en la clasificación (descrita más abajo), nada de esto se nos envía. Al desinstalar el juego, se borra."
@@ -30,6 +30,10 @@
       "label": "Google Play Juegos (Android, opcional).",
       "text": "Mientras tengas la sesión iniciada en Google Play Juegos, tu ID de jugador de Play Juegos también se vincula a tu ID de jugador anónimo en Unity Authentication, para que tu lugar en la clasificación te siga a un teléfono nuevo o a otro dispositivo; Unity recibe el ID de jugador de Play Juegos, nunca tu correo. El juego también publica tus distancias en una clasificación de Google Play Juegos, que Google muestra con el nombre y la foto de tu perfil de Play Juegos, donde otros jugadores pueden verlas según tu configuración de Play Juegos; Google trata esta información según su propia política de privacidad. El juego no usa las partidas guardadas de Play Juegos. Aparte de tu nombre de jugador de Play Juegos, que el juego puede usar como tu nombre en la clasificación, no recibe tu correo, tu nombre real ni tu foto de perfil."
     },
+    "analytics": {
+      "label": "Medir cómo se juega (solo si eliges Permitir).",
+      "text": "Al abrir el juego por primera vez, pregunta si puede medir cómo se juega. Si eliges Permitir, Unity Analytics recibe: cuándo empieza y termina una carrera (el modo, la distancia, el tiempo, las monedas, cómo terminó, las veces que reviviste y tu Rango de Ladrona); cuándo se muestra, se completa o se omite un consejo; y, cuando algo falla, el tipo de error y el lugar del código del juego donde ocurrió, nunca un mensaje, un nombre ni un identificador. Unity también registra sus propios eventos estándar (un jugador nuevo, el inicio, el fin y la duración de una sesión) con el modelo del dispositivo, la versión del sistema y el país. Puedes cambiar tu respuesta cuando quieras en Ajustes. Si eliges No permitir, nada de esto se envía."
+    },
     "ads": {
       "label": "Datos de publicidad.",
       "text": "Google AdMob, el software de anuncios del juego, y los socios publicitarios de Google pueden recopilar los datos que se describen en Publicidad, más abajo."
@@ -45,11 +49,15 @@
     "engine": {
       "label": "Estadísticas del dispositivo.",
       "text": "Cuando el juego se inicia, Unity, el motor con el que está hecho, puede enviar a Unity Technologies datos técnicos de tu dispositivo, como el modelo, el sistema operativo, el hardware gráfico y la pantalla, para mejorar su motor. No incluyen tu nombre ni tus datos de contacto, ni nada sobre cómo juegas. Unity los maneja según su propia política de privacidad."
+    },
+    "share": {
+      "label": "Compartir un resultado.",
+      "text": "El botón Compartir crea una imagen de tu tarjeta de resultado y la entrega al menú de compartir de tu teléfono. El juego no la envía a ningún lugar por sí mismo."
     }
   },
   "nocollect": {
     "title": "Qué no recopila",
-    "text": "El juego no tiene cuentas propias, guardado en la nube, estadísticas de juego ni informes de errores. No recopila tu nombre real, correo electrónico, número de teléfono, contactos, ubicación precisa, fotos, ni datos del micrófono o la cámara. Nunca ve los datos de tu tarjeta; las compras las manejan Google Play o la App Store de Apple."
+    "text": "El juego no tiene cuentas propias ni guardado en la nube y, salvo que elijas Permitir, tampoco estadísticas de juego ni informes de errores. No recopila tu nombre real, correo electrónico, número de teléfono, contactos, ubicación precisa, fotos, ni datos del micrófono o la cámara. Nunca ve los datos de tu tarjeta; las compras las manejan Google Play o la App Store de Apple."
   },
   "advertising": {
     "title": "Publicidad",
@@ -103,11 +111,15 @@
     "li2": "Jugar sin conexión: el juego funciona sin internet. Los anuncios, la compra y la búsqueda de actualizaciones necesitan conexión.",
     "li3": "Borrar datos: al desinstalar el juego se borra todo lo que guardó en tu teléfono. Para pedirnos que eliminemos tu entrada de la clasificación, escríbenos (consulta más abajo); como tu ID de jugador es anónimo, es posible que te pidamos datos como tu nombre en la clasificación y fechas aproximadas para poder localizar tus registros. Google y las tiendas conservan sus propios registros según sus políticas.",
     "li4": "Google Play Juegos: puedes cerrar la sesión de Google Play Juegos o cambiar quién ve tu perfil en la configuración de Google Play Juegos; los datos de Play Juegos se administran en tu propio perfil de Play Juegos. Para desvincular tu lugar en la clasificación de tu cuenta de Play Juegos, contáctanos.",
-    "li5": "Nombre en la clasificación: puedes cambiarlo cuando quieras en Ajustes, en Jugador (de 3 a 16 letras o cifras). El nombre que escribas sustituye al nombre generado y a tu nombre de jugador de Play Juegos, y el nombre nuevo se muestra en la clasificación. No uses tu nombre real."
+    "li5": "Nombre en la clasificación: puedes cambiarlo cuando quieras en Ajustes, en Jugador (de 3 a 16 letras o cifras). El nombre que escribas sustituye al nombre generado y a tu nombre de jugador de Play Juegos, y el nombre nuevo se muestra en la clasificación. No uses tu nombre real.",
+    "board": {
+      "label": "Borrar tus datos de la tabla.",
+      "text": "Ajustes > Borrar mis datos de la tabla elimina tu nombre, tu identificador de jugador y tu carrera más larga de la tabla mundial. Si ya no tienes el juego, escribe a inkwildgames@gmail.com."
+    }
   },
   "providers": {
     "title": "Quién procesa tu información",
-    "text": "Usamos Unity Gaming Services (Unity Technologies) para el inicio de sesión anónimo y la clasificación, Google AdMob (Google) para mostrar anuncios, Google Play Juegos (Google) para su inicio de sesión opcional y su clasificación en Android, y Google Play o la App Store de Apple para la compra de Quitar anuncios y, en Android, para buscar actualizaciones. Ellos procesan la información según sus propios términos y pueden hacerlo en países distintos al tuyo, incluido Estados Unidos. No vendemos tu nombre ni tus datos de contacto (no los tenemos). Los datos de publicidad descritos en Publicidad pueden llegar a Google y sus socios publicitarios, lo que algunas leyes llaman compartir información con fines publicitarios; puedes limitarlo con las opciones descritas ahí.",
+    "text": "Usamos Unity Gaming Services (Unity Technologies) para el inicio de sesión anónimo, la clasificación y, si lo permites, la analítica de juego, Google AdMob (Google) para mostrar anuncios, Google Play Juegos (Google) para su inicio de sesión opcional y su clasificación en Android, y Google Play o la App Store de Apple para la compra de Quitar anuncios y, en Android, para buscar actualizaciones. Ellos procesan la información según sus propios términos y pueden hacerlo en países distintos al tuyo, incluido Estados Unidos. No vendemos tu nombre ni tus datos de contacto (no los tenemos). Los datos de publicidad descritos en Publicidad pueden llegar a Google y sus socios publicitarios, lo que algunas leyes llaman compartir información con fines publicitarios; puedes limitarlo con las opciones descritas ahí.",
     "link": "Lee la política de privacidad de Unity",
     "linkAria": "Política de privacidad de Unity (se abre en una pestaña nueva)",
     "googleLink": "Lee la política de privacidad de Google",
@@ -131,7 +143,7 @@
   },
   "changes": {
     "title": "Cambios a esta política",
-    "text": "Si el juego cambia de un modo que afecte tu privacidad (por ejemplo, si agrega guardado en la nube, logros o estadísticas de juego), actualizaremos esta política antes de que esa versión te llegue. La fecha de arriba indica cuándo se actualizó por última vez."
+    "text": "Si el juego cambia de un modo que afecte tu privacidad (por ejemplo, si agrega guardado en la nube o logros), actualizaremos esta política antes de que esa versión te llegue. La fecha de arriba indica cuándo se actualizó por última vez."
   },
   "website": {
     "title": "Este sitio web",

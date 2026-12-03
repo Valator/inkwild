@@ -16,7 +16,11 @@
     "intro": "Little Fortuna asks for no email address, real name, or password, apart from your leaderboard entry and the play measurement you can allow (below), it sends us nothing about how you play. This is everything it handles:",
     "device": {
       "label": "Kept on your device only.",
-      "text": "Your gold, best distance, and number of finished runs; your upgrades, Thief Rank, guild jobs, and daily heist calendar; your tools, outfits, and treasures; the hazards you have already met; a record of your best run, so you can race it again; which how-to tips you have seen; your music, effects, vibration, Calm mode, and language settings; when you last saw an ad, so ads stay spaced out; and whether you own Remove Ads, so the game works offline. Apart from your leaderboard entry (described below), none of this is sent to us. Uninstalling the game deletes it."
+      "text": "Your gold, best distance, and number of finished runs; your upgrades, Thief Rank, guild jobs, and daily heist calendar; your daily heist streak; the days you last opened the game and collected the fence's purse; whether you turned reminders on; your tools, outfits, and treasures; the hazards you have already met; a record of your best run, so you can race it again; which how-to tips you have seen; your music, effects, vibration, Calm mode, and language settings; when you last saw an ad, so ads stay spaced out; and whether you own Remove Ads, so the game works offline. Apart from your leaderboard entry (described below), none of this is sent to us. Uninstalling the game deletes it."
+    },
+    "reminders": {
+      "label": "Reminders (Android).",
+      "text": "If you choose Remind me after completing a daily heist, Android asks whether the game may show notifications. The game then schedules reminders on your phone itself: at most one a day, only while you are away, and for no more than three days after you leave, about what is waiting in the game. They never contain ads. Nothing about them is sent to us or to anyone else. You can turn them off in Settings > Sound > Reminders or in your phone's notification settings."
     },
     "id": {
       "label": "Anonymous player ID.",
@@ -68,7 +72,7 @@
     },
     "rewarded": {
       "label": "Optional rewarded ads.",
-      "text": "You may choose to watch a short ad for an in-game benefit: Vanish, a second chance when the City Watch corners you (once per run), or doubling the gold from a run. Watching is never required, and players who buy Remove Ads get these benefits without an ad."
+      "text": "You may choose to watch a short ad for an in-game benefit: Vanish, a second chance when the City Watch corners you (once per run); doubling the gold from a run, including that day's daily heist pay; tripling the fence's purse, a small gift of gold waiting in the menu (once a day); or keeping a daily heist streak you missed the day before (at most once a week). Watching is never required, and players who buy Remove Ads get these benefits without an ad."
     },
     "data": {
       "intro": "To show and measure ads, Google AdMob (the Google Mobile Ads SDK) in the game and Google's ad partners may collect:",
@@ -93,7 +97,7 @@
     "title": "Purchases",
     "intro": "Little Fortuna is free to play. Gold is earned only by playing and is never sold. The game offers one optional, one-time purchase: Remove Ads.",
     "pay": "You pay through Google Play or the Apple App Store, which handle your payment. The game never sees your card details.",
-    "effect": "Remove Ads turns off every ad permanently, and you get Vanish and the doubled gold without watching an ad. It changes nothing else in the game.",
+    "effect": "Remove Ads turns off every ad permanently, and you get Vanish, the doubled gold, the tripled fence's purse and the kept streak without watching an ad. It changes nothing else in the game.",
     "restore": "We have no account system of our own. If you get a new phone, the purchase is restored from the store; you can also tap Restore purchases in Settings. The game keeps a copy on your phone so it works offline."
   },
   "use": {
@@ -115,7 +119,8 @@
     "board": {
       "label": "Deleting your board data.",
       "text": "In the game, Settings > Player > Worldwide board > Delete my data removes your name, your player id and your longest run from the worldwide board. If you no longer have the game, write to inkwildgames@gmail.com."
-    }
+    },
+    "reminders": "Reminders: turn them on or off in Settings > Sound > Reminders, or in your phone's notification settings. If you never choose Remind me, the game never asks for permission to show notifications."
   },
   "providers": {
     "title": "Who processes your information",

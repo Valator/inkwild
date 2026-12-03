@@ -24,9 +24,9 @@ function renderFortuna(locale: LocaleCode) {
 }
 
 describe.each([
-  ['en', 'Privacy Policy', 'Last updated: December 1, 2026', 'Device statistics.'],
-  ['es', 'Política de privacidad', 'Última actualización: 1 de diciembre de 2026', 'Estadísticas del dispositivo.'],
-  ['zh', '隐私政策', '最后更新：2026年12月1日', '设备统计信息。'],
+  ['en', 'Privacy Policy', 'Last updated: December 3, 2026', 'Device statistics.'],
+  ['es', 'Política de privacidad', 'Última actualización: 3 de diciembre de 2026', 'Estadísticas del dispositivo.'],
+  ['zh', '隐私政策', '最后更新：2026年12月3日', '设备统计信息。'],
 ] as const)("Little Fortuna's privacy page in %s", (locale, title, updated, engineLabel) => {
   it('has one h1, the update date and a heading for every section', () => {
     renderFortuna(locale)
@@ -68,6 +68,15 @@ describe.each([
     expect(main).toMatch(/Worldwide board > Delete my data|Tabla mundial > Borrar mis datos|全球榜单 > 删除我的数据/)
     expect(main).toMatch(/Share|Compartir|分享/)
     expect(main).not.toMatch(/no play statistics, and|no tiene cuentas propias ni estadísticas/)
+  })
+
+  it('describes the rewarded ads and the local reminders', () => {
+    renderFortuna(locale)
+    const main = screen.getByRole('main').textContent ?? ''
+    expect(main).toMatch(/Remind me|Avísame|提醒我/)
+    expect(main).toMatch(/Settings > Sound > Reminders|Opciones > Sonido > Avisos|设置 > 声音 > 提醒/)
+    expect(main).toMatch(/fence's purse|bolsa del perista|销赃人的钱袋/)
+    expect(main).not.toMatch(/Ajustes > Sonido/)
   })
 
   it('keeps the Unity device statistics paragraph', () => {

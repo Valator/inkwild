@@ -16,7 +16,11 @@
     "intro": "Little Fortuna no te pide correo electrónico, nombre real ni contraseña, y, aparte de tu entrada en la clasificación y de la medición de juego que puedes permitir (más abajo), no nos envía nada sobre cómo juegas. Esto es todo lo que maneja:",
     "device": {
       "label": "Solo en tu dispositivo.",
-      "text": "Tu oro, tu mejor distancia y el número de carreras terminadas; tus mejoras, tu rango de ladrona, los encargos del gremio y el calendario del golpe diario; tus herramientas, atuendos y tesoros; los peligros que ya conociste; un registro de tu mejor carrera, para que puedas competir contra ella; qué consejos ya viste; tus ajustes de música, efectos, vibración, Modo calma e idioma; cuándo viste el último anuncio, para espaciarlos; y si tienes Quitar anuncios, para que el juego funcione sin conexión. Salvo tu entrada en la clasificación (descrita más abajo), nada de esto se nos envía. Al desinstalar el juego, se borra."
+      "text": "Tu oro, tu mejor distancia y el número de carreras terminadas; tus mejoras, tu rango de ladrona, los encargos del gremio y el calendario del golpe diario; tu racha del golpe diario; los días en que abriste el juego por última vez y recogiste la bolsa del perista; si activaste los avisos; tus herramientas, atuendos y tesoros; los peligros que ya conociste; un registro de tu mejor carrera, para que puedas competir contra ella; qué consejos ya viste; tus ajustes de música, efectos, vibración, Modo calma e idioma; cuándo viste el último anuncio, para espaciarlos; y si tienes Quitar anuncios, para que el juego funcione sin conexión. Salvo tu entrada en la clasificación (descrita más abajo), nada de esto se nos envía. Al desinstalar el juego, se borra."
+    },
+    "reminders": {
+      "label": "Avisos (Android).",
+      "text": "Si eliges Avísame después de completar un golpe diario, Android te pregunta si el juego puede mostrar notificaciones. Entonces el juego programa avisos en tu propio teléfono: como máximo uno al día, solo mientras estás fuera y durante no más de tres días después de que te vayas, sobre lo que te espera en el juego. Nunca llevan anuncios. No se nos envía nada sobre ellos ni a nadie más. Puedes desactivarlos en Opciones > Sonido > Avisos o en los ajustes de notificaciones de tu teléfono."
     },
     "id": {
       "label": "ID de jugador anónimo.",
@@ -68,7 +72,7 @@
     },
     "rewarded": {
       "label": "Anuncios opcionales con recompensa.",
-      "text": "Puedes elegir ver un anuncio corto a cambio de un beneficio en el juego: Escapa, una segunda oportunidad cuando la Guardia te acorrala (una vez por carrera), o duplicar el oro de una carrera. Nunca es obligatorio, y quienes compran Quitar anuncios reciben estos beneficios sin ver un anuncio."
+      "text": "Puedes elegir ver un anuncio corto a cambio de un beneficio en el juego: Escapa, una segunda oportunidad cuando la Guardia te acorrala (una vez por carrera); duplicar el oro de una carrera, incluida la paga del golpe del día; triplicar la bolsa del perista, un pequeño regalo de oro que te espera en el menú (una vez al día); o conservar una racha del golpe del día que perdiste el día anterior (como máximo una vez por semana). Nunca es obligatorio, y quienes compran Quitar anuncios reciben estos beneficios sin ver un anuncio."
     },
     "data": {
       "intro": "Para mostrar y medir los anuncios, Google AdMob (el SDK de Google Mobile Ads) en el juego y los socios publicitarios de Google pueden recopilar:",
@@ -93,7 +97,7 @@
     "title": "Compras",
     "intro": "Little Fortuna es gratis. El oro solo se gana jugando y nunca se vende. El juego ofrece una compra única y opcional: Quitar anuncios.",
     "pay": "Pagas a través de Google Play o la App Store de Apple, que manejan tu pago. El juego nunca ve los datos de tu tarjeta.",
-    "effect": "Quitar anuncios desactiva todos los anuncios para siempre, y recibes Escapa y el oro duplicado sin ver un anuncio. No cambia nada más del juego.",
+    "effect": "Quitar anuncios desactiva todos los anuncios para siempre, y recibes Escapa, el oro duplicado, la bolsa del perista triplicada y la racha conservada sin ver un anuncio. No cambia nada más del juego.",
     "restore": "No tenemos un sistema de cuentas propio. Si cambias de teléfono, la compra se restaura desde la tienda; también puedes tocar Restaurar compras en Opciones. El juego guarda una copia en tu teléfono para funcionar sin conexión."
   },
   "use": {
@@ -115,7 +119,8 @@
     "board": {
       "label": "Borrar tus datos de la tabla.",
       "text": "En el juego, Opciones > Jugador > Tabla mundial > Borrar mis datos quita tu nombre, tu identificador de jugador y tu carrera más larga de la tabla mundial. Si ya no tienes el juego, escribe a inkwildgames@gmail.com."
-    }
+    },
+    "reminders": "Avisos: actívalos o desactívalos en Opciones > Sonido > Avisos, o en los ajustes de notificaciones de tu teléfono. Si nunca eliges Avísame, el juego nunca pide permiso para mostrar notificaciones."
   },
   "providers": {
     "title": "Quién procesa tu información",

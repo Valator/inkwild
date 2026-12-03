@@ -18,6 +18,9 @@ export function FortunaPrivacyPage() {
             <strong>{t('collect.device.label')}</strong> {t('collect.device.text')}
           </li>
           <li>
+            <strong>{t('collect.reminders.label')}</strong> {t('collect.reminders.text')}
+          </li>
+          <li>
             <strong>{t('collect.id.label')}</strong> {t('collect.id.text')}
           </li>
           <li>
@@ -102,6 +105,7 @@ export function FortunaPrivacyPage() {
       <PolicySection id="choices" title={t('choices.title')}>
         <ul>
           <li>{t('choices.li1')}</li>
+          <li>{t('choices.reminders')}</li>
           <li>{t('choices.li2')}</li>
           <li>{t('choices.li3')}</li>
           <li>{t('choices.li4')}</li>

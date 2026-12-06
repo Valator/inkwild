@@ -13,7 +13,7 @@
   "intro": "Esta política explica qué información maneja Little Fortuna: Thief & Tumble (el \"juego\"), por qué y qué opciones tienes. \"Nosotros\" se refiere a InkWild Games, el estudio independiente que hace el juego.",
   "collect": {
     "title": "Qué maneja el juego",
-    "intro": "Little Fortuna no te pide correo electrónico, nombre real ni contraseña, y, aparte de tu entrada en la clasificación y de la medición de juego que puedes permitir (más abajo), no nos envía nada sobre cómo juegas. Esto es todo lo que maneja:",
+    "intro": "Little Fortuna no te pide correo electrónico, nombre real ni contraseña, y, aparte de tus entradas en la clasificación, la copia en la nube de tu progreso y la medición de juego que puedes permitir (todo más abajo), no nos envía nada sobre cómo juegas. Esto es todo lo que maneja:",
     "device": {
       "label": "En tu dispositivo.",
       "text": "Tu oro, tu mejor distancia y el número de carreras terminadas; tus mejoras, tu rango de ladrona, los encargos del gremio y el calendario del golpe diario; tu racha del golpe diario; los días en que abriste el juego por última vez y recogiste la bolsa del perista; si activaste los avisos; tus herramientas, atuendos y tesoros; los peligros que ya conociste; un registro de tu mejor carrera, para que puedas competir contra ella; qué consejos ya viste; tus ajustes de música, efectos, vibración, Modo calma e idioma; cuándo viste el último anuncio, para espaciarlos; y si tienes Quitar anuncios, para que el juego funcione sin conexión. La mayor parte también se guarda en la copia en la nube descrita más abajo; tu entrada en la clasificación también se describe más abajo. Al desinstalar el juego, se borra lo que está en tu teléfono."
@@ -36,7 +36,7 @@
     },
     "playgames": {
       "label": "Google Play Juegos (Android, opcional).",
-      "text": "Mientras tengas la sesión iniciada en Google Play Juegos, tu ID de jugador de Play Juegos también se vincula a tu ID de jugador anónimo en Unity Authentication, para que tu lugar en la clasificación te siga a un teléfono nuevo o a otro dispositivo; Unity recibe el ID de jugador de Play Juegos, nunca tu correo. El juego también publica tus distancias en una clasificación de Google Play Juegos, que Google muestra con el nombre y la foto de tu perfil de Play Juegos, donde otros jugadores pueden verlas según tu configuración de Play Juegos; Google trata esta información según su propia política de privacidad. El juego no usa las partidas guardadas de Play Juegos. Aparte de tu nombre de jugador de Play Juegos, que el juego puede usar como tu nombre en la clasificación, no recibe tu correo, tu nombre real ni tu foto de perfil."
+      "text": "Mientras tengas la sesión iniciada en Google Play Juegos, tu ID de jugador de Play Juegos también se vincula a tu ID de jugador anónimo en Unity Authentication, para que tu lugar en la clasificación te siga a un teléfono nuevo o a otro dispositivo; Unity recibe el ID de jugador de Play Juegos, nunca tu correo. Iniciar sesión también permite que la copia en la nube de tu progreso te siga a un teléfono nuevo. El juego también publica tus distancias en una clasificación de Google Play Juegos, que Google muestra con el nombre y la foto de tu perfil de Play Juegos, donde otros jugadores pueden verlas según tu configuración de Play Juegos; Google trata esta información según su propia política de privacidad. El juego no usa las partidas guardadas de Play Juegos. Aparte de tu nombre de jugador de Play Juegos, que el juego puede usar como tu nombre en la clasificación, no recibe tu correo, tu nombre real ni tu foto de perfil."
     },
     "analytics": {
       "label": "Medir cómo se juega (solo si eliges Permitir).",
@@ -106,23 +106,22 @@
   },
   "use": {
     "title": "Cómo usamos la información",
-    "li1": "Para que el juego funcione y tu progreso se guarde en tu teléfono.",
+    "li1": "Para que el juego funcione y tu progreso se guarde en tu teléfono y en su copia en la nube.",
     "li2": "Para mostrar anuncios, y para quitarlos si compras Quitar anuncios.",
     "li3": "Para verificar con la tienda si tienes Quitar anuncios.",
     "li4": "En Android, para saber si hay una actualización obligatoria.",
     "li5": "Para mostrar tu nombre y tu carrera más larga en la clasificación, y para comprobar que una carrera era posible antes de publicarla.",
-    "li6": "En Android, si inicias sesión con Google Play Juegos, para que conserves tu lugar en la clasificación en un teléfono nuevo o en otro dispositivo, y para publicar tus distancias en su clasificación.",
-    "li7": "Para mantener una copia de tu progreso, de modo que pueda seguirte a un teléfono nuevo o volver después de reinstalar."
+    "li6": "En Android, si inicias sesión con Google Play Juegos, para que conserves tu lugar en la clasificación en un teléfono nuevo o en otro dispositivo, y para publicar tus distancias en su clasificación."
   },
   "choices": {
     "title": "Tus opciones",
     "li1": "Anuncios: cambia tu consentimiento con el botón Privacidad de anuncios en Opciones (donde se muestra un formulario de consentimiento), o restablece o limita el identificador de publicidad en los ajustes del teléfono. En iPhone puedes cambiar si el juego puede rastrearte en los Ajustes del teléfono. Comprar Quitar anuncios desactiva todos los anuncios.",
     "li2": "Jugar sin conexión: el juego funciona sin internet. Los anuncios, la compra y la búsqueda de actualizaciones necesitan conexión.",
-    "li3": "Borrar datos: al desinstalar el juego se borra todo lo que guardó en tu teléfono. Para pedirnos que eliminemos tu entrada de la clasificación, escríbenos (consulta más abajo); como tu ID de jugador es anónimo, es posible que te pidamos datos como tu nombre en la clasificación y fechas aproximadas para poder localizar tus registros. Google y las tiendas conservan sus propios registros según sus políticas.",
+    "li3": "Borrar datos: al desinstalar el juego se borra todo lo que guardó en tu teléfono. Desinstalar no borra la copia en la nube de tu progreso ni tus entradas en la clasificación: usa primero Borrar mis datos en el juego, o escríbenos. Para pedirnos que eliminemos tu entrada de la clasificación, escríbenos (consulta más abajo); como tu ID de jugador es anónimo, es posible que te pidamos datos como tu nombre en la clasificación y fechas aproximadas para poder localizar tus registros. Google y las tiendas conservan sus propios registros según sus políticas.",
     "li4": "Google Play Juegos: puedes cerrar la sesión de Google Play Juegos o cambiar quién ve tu perfil en la configuración de Google Play Juegos; los datos de Play Juegos se administran en tu propio perfil de Play Juegos. Para desvincular tu lugar en la clasificación de tu cuenta de Play Juegos, contáctanos.",
     "li5": "Nombre en la clasificación: puedes cambiarlo cuando quieras en Opciones, en Jugador (de 3 a 16 letras o cifras). El nombre que escribas sustituye al nombre generado y a tu nombre de jugador de Play Juegos, y el nombre nuevo se muestra en la clasificación. No uses tu nombre real.",
     "board": {
-      "label": "Borrar tus datos de la tabla.",
+      "label": "Borrar tus datos en línea.",
       "text": "En el juego, Opciones > Jugador > Tabla mundial > Borrar mis datos quita tu nombre, tu identificador de jugador y tus carreras de ambas clasificaciones y borra tu cuenta de jugador anónima, bajo la cual se guarda la copia en la nube de tu progreso; después el juego no mantiene ninguna copia en la nube ni envía nada a las clasificaciones. Si ya no tienes el juego, o quieres que confirmemos que no queda nada, escribe a inkwildgames@gmail.com."
     },
     "reminders": "Avisos: actívalos o desactívalos en Opciones > Sonido > Avisos, o en los ajustes de notificaciones de tu teléfono. Si nunca eliges Avísame, el juego nunca pide permiso para mostrar notificaciones."
@@ -137,7 +136,7 @@
   },
   "retention": {
     "title": "Cuánto tiempo lo guardamos",
-    "text": "El juego guarda tu progreso en tu teléfono hasta que lo desinstales. Las entradas de la clasificación se guardan en los servidores de Unity mientras exista la clasificación. La copia en la nube de tu progreso se guarda en los servidores de Unity hasta que uses Borrar mis datos o nos pidas borrarla. Google y sus socios publicitarios conservan los datos de publicidad, Google conserva tus datos de Play Juegos y las tiendas tu registro de compra, según sus propias políticas."
+    "text": "El juego guarda tu progreso en tu teléfono hasta que lo desinstales. Las entradas de la clasificación de carreras más largas se guardan en los servidores de Unity mientras exista la clasificación. Las entradas de la clasificación de hoy se eliminan todos los días a las 00:00 UTC. La copia en la nube de tu progreso se guarda en los servidores de Unity hasta que uses Borrar mis datos o nos pidas borrarla. Google y sus socios publicitarios conservan los datos de publicidad, Google conserva tus datos de Play Juegos y las tiendas tu registro de compra, según sus propias políticas."
   },
   "children": {
     "title": "Menores",

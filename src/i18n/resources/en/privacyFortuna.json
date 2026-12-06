@@ -13,7 +13,7 @@
   "intro": "This policy explains what information Little Fortuna: Thief & Tumble (the \"game\") handles, why, and what choices you have. \"We\" means InkWild Games, the independent studio that makes the game.",
   "collect": {
     "title": "What the game handles",
-    "intro": "Little Fortuna asks for no email address, real name, or password, apart from your leaderboard entry and the play measurement you can allow (below), it sends us nothing about how you play. This is everything it handles:",
+    "intro": "Little Fortuna asks for no email address, real name, or password, apart from your leaderboard entries, the cloud copy of your progress and the play measurement you can allow (all below), it sends us nothing about how you play. This is everything it handles:",
     "device": {
       "label": "On your device.",
       "text": "Your gold, best distance, and number of finished runs; your upgrades, Thief Rank, guild jobs, and daily heist calendar; your daily heist streak; the days you last opened the game and collected the fence's purse; whether you turned reminders on; your tools, outfits, and treasures; the hazards you have already met; a record of your best run, so you can race it again; which how-to tips you have seen; your music, effects, vibration, Calm mode, and language settings; when you last saw an ad, so ads stay spaced out; and whether you own Remove Ads, so the game works offline. Most of this is also kept in the cloud copy described below; your leaderboard entry is described below too. Uninstalling the game deletes what is on your phone."
@@ -36,7 +36,7 @@
     },
     "playgames": {
       "label": "Google Play Games (Android, optional).",
-      "text": "While you are signed in with Google Play Games, your Play Games player ID is also linked to your anonymous player ID in Unity Authentication, so your place on the leaderboard follows you to a new phone or another device; Unity receives the Play Games player ID, never your email address. The game also posts your distances to a Google Play Games leaderboard, which Google shows with your Play Games profile name and picture, where other players may see them depending on your Play Games settings; Google handles this under its own privacy policy. The game does not use Play Games saved games. Apart from your Play Games gamer name, which the game can use as your leaderboard name, it does not receive your email address, real name, or profile picture."
+      "text": "While you are signed in with Google Play Games, your Play Games player ID is also linked to your anonymous player ID in Unity Authentication, so your place on the leaderboard follows you to a new phone or another device; Unity receives the Play Games player ID, never your email address. Signing in also lets the cloud copy of your progress follow you to a new phone. The game also posts your distances to a Google Play Games leaderboard, which Google shows with your Play Games profile name and picture, where other players may see them depending on your Play Games settings; Google handles this under its own privacy policy. The game does not use Play Games saved games. Apart from your Play Games gamer name, which the game can use as your leaderboard name, it does not receive your email address, real name, or profile picture."
     },
     "analytics": {
       "label": "Measuring play (only if you choose Allow).",
@@ -106,23 +106,22 @@
   },
   "use": {
     "title": "How we use information",
-    "li1": "To run the game and keep your progress on your phone.",
+    "li1": "To run the game and keep your progress on your phone and in its cloud copy.",
     "li2": "To show ads, and to turn them off if you buy Remove Ads.",
     "li3": "To check with the store whether you own Remove Ads.",
     "li4": "On Android, to check whether a required update is available.",
     "li5": "To show your name and longest run on the leaderboard, and to check that a run was possible before it is posted.",
-    "li6": "On Android, if you sign in with Google Play Games, to keep your place on the leaderboard when you get a new phone or use another device, and to post your distances to its leaderboard.",
-    "li7": "To keep a copy of your progress so it can follow you to a new phone or come back after a reinstall."
+    "li6": "On Android, if you sign in with Google Play Games, to keep your place on the leaderboard when you get a new phone or use another device, and to post your distances to its leaderboard."
   },
   "choices": {
     "title": "Your choices",
     "li1": "Ads: change your consent with the Ad privacy button in Settings (where a consent form is shown), or reset or limit the advertising identifier in your phone's settings. On iPhone you can change whether the game may track you in the phone's Settings. Buying Remove Ads turns every ad off.",
     "li2": "Offline play: the game works without a connection. Ads, the purchase, and the update check need one.",
-    "li3": "Deleting data: uninstalling the game deletes everything it saved on your phone. To ask us to remove your leaderboard entry, contact us (see below); because your player ID is anonymous, we may ask for details such as your leaderboard name and approximate dates so we can find your records. Google and the stores keep their own records under their own policies.",
+    "li3": "Deleting data: uninstalling the game deletes everything it saved on your phone. Uninstalling does not delete the cloud copy of your progress or your leaderboard entries: use Delete my data in the game first, or write to us. To ask us to remove your leaderboard entry, contact us (see below); because your player ID is anonymous, we may ask for details such as your leaderboard name and approximate dates so we can find your records. Google and the stores keep their own records under their own policies.",
     "li4": "Google Play Games: you can sign out of Google Play Games or change who sees your profile in the Google Play Games settings; Play Games data is managed in your own Play Games profile. To have your leaderboard place unlinked from your Play Games account, contact us.",
     "li5": "Leaderboard name: you can change it at any time in Settings, under Player (3 to 16 letters or digits). The name you type replaces the generated name and your Play Games gamer name, and the new name is shown on the leaderboard. Please do not use your real name.",
     "board": {
-      "label": "Deleting your board data.",
+      "label": "Deleting your online data.",
       "text": "In the game, Settings > Player > Worldwide board > Delete my data removes your name, your player id and your runs from both boards and deletes your anonymous player account, which the cloud copy of your progress is kept under; after that the game keeps no cloud copy and sends nothing to the boards. If you no longer have the game, or want us to confirm that nothing is left, write to inkwildgames@gmail.com."
     },
     "reminders": "Reminders: turn them on or off in Settings > Sound > Reminders, or in your phone's notification settings. If you never choose Remind me, the game never asks for permission to show notifications."
@@ -137,7 +136,7 @@
   },
   "retention": {
     "title": "How long we keep it",
-    "text": "The game keeps your progress on your phone until you uninstall it. Leaderboard entries are kept on Unity's servers while the leaderboard exists. The cloud copy of your progress is kept on Unity's servers until you use Delete my data or ask us to delete it. Google and its ad partners keep advertising data, Google keeps your Play Games data, and the stores keep your purchase record, under their own policies."
+    "text": "The game keeps your progress on your phone until you uninstall it. Entries on the longest-runs leaderboard are kept on Unity's servers while the leaderboard exists. Entries on today's board are removed every day at 00:00 UTC. The cloud copy of your progress is kept on Unity's servers until you use Delete my data or ask us to delete it. Google and its ad partners keep advertising data, Google keeps your Play Games data, and the stores keep your purchase record, under their own policies."
   },
   "children": {
     "title": "Children",

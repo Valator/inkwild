@@ -102,7 +102,6 @@ export function FortunaPrivacyPage() {
           <li>{t('use.li4')}</li>
           <li>{t('use.li5')}</li>
           <li>{t('use.li6')}</li>
-          <li>{t('use.li7')}</li>
         </ul>
       </PolicySection>
 

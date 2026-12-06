@@ -24,6 +24,9 @@ export function FortunaPrivacyPage() {
             <strong>{t('collect.id.label')}</strong> {t('collect.id.text')}
           </li>
           <li>
+            <strong>{t('collect.cloud.label')}</strong> {t('collect.cloud.text')}
+          </li>
+          <li>
             <strong>{t('collect.leaderboard.label')}</strong> {t('collect.leaderboard.text')}
           </li>
           <li>
@@ -99,6 +102,7 @@ export function FortunaPrivacyPage() {
           <li>{t('use.li4')}</li>
           <li>{t('use.li5')}</li>
           <li>{t('use.li6')}</li>
+          <li>{t('use.li7')}</li>
         </ul>
       </PolicySection>
 

@@ -24,9 +24,9 @@ function renderFortuna(locale: LocaleCode) {
 }
 
 describe.each([
-  ['en', 'Privacy Policy', 'Last updated: December 3, 2026', 'Device statistics.'],
-  ['es', 'Política de privacidad', 'Última actualización: 3 de diciembre de 2026', 'Estadísticas del dispositivo.'],
-  ['zh', '隐私政策', '最后更新：2026年12月3日', '设备统计信息。'],
+  ['en', 'Privacy Policy', 'Last updated: December 5, 2026', 'Device statistics.'],
+  ['es', 'Política de privacidad', 'Última actualización: 5 de diciembre de 2026', 'Estadísticas del dispositivo.'],
+  ['zh', '隐私政策', '最后更新：2026年12月5日', '设备统计信息。'],
 ] as const)("Little Fortuna's privacy page in %s", (locale, title, updated, engineLabel) => {
   it('has one h1, the update date and a heading for every section', () => {
     renderFortuna(locale)
@@ -68,6 +68,16 @@ describe.each([
     expect(main).toMatch(/Worldwide board > Delete my data|Tabla mundial > Borrar mis datos|全球榜单 > 删除我的数据/)
     expect(main).toMatch(/Share|Compartir|分享/)
     expect(main).not.toMatch(/no play statistics, and|no tiene cuentas propias ni estadísticas/)
+  })
+
+  it('describes the cloud copy of progress and the daily board, and no longer claims there is no cloud save', () => {
+    renderFortuna(locale)
+    const main = screen.getByRole('main').textContent ?? ''
+    expect(main).toMatch(/Unity Cloud Save/)
+    expect(main).toMatch(/00:00 UTC/)
+    expect(main).toMatch(/Delete my data|Borrar mis datos|删除我的数据/)
+    expect(main).not.toMatch(/no cloud saves|ni guardado en la nube|没有云存档/)
+    expect(main).not.toMatch(/adding cloud saves|agrega guardado en la nube|加入云存档/)
   })
 
   it('describes the rewarded ads and the local reminders', () => {

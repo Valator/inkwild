@@ -114,7 +114,7 @@
   },
   "providers": {
     "title": "Who processes your information",
-    "text": "We use Unity Gaming Services (Unity Technologies) for anonymous sign-in, Cloud Save, and analytics, Google AdMob (Google) to show ads, and Google Play Games (Google) for achievements, its leaderboard, and optional sign-in on Android. Unity, Google, and Google's ad partners process information under their own terms, and they may process it in countries other than yours, including the United States. We do not sell your name or contact details (we do not have them). The advertising data described under Advertising may be received by Google and its ad partners, which some laws describe as sharing information for advertising; you can limit this with the choices described there.",
+    "text": "We use Unity Gaming Services (Unity Technologies) for anonymous sign-in, Cloud Save, analytics, and Remote Config, Google AdMob (Google) to show ads, and Google Play Games (Google) for achievements, its leaderboard, and optional sign-in on Android. Unity, Google, and Google's ad partners process information under their own terms, and they may process it in countries other than yours, including the United States. We do not sell your name or contact details (we do not have them). The advertising data described under Advertising may be received by Google and its ad partners, which some laws describe as sharing information for advertising; you can limit this with the choices described there.",
     "link": "Read Unity's privacy policy",
     "linkAria": "Unity's privacy policy (opens in a new tab)",
     "googleLink": "Read Google's privacy policy",

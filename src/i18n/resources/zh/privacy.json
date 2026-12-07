@@ -114,7 +114,7 @@
   },
   "providers": {
     "title": "谁在处理你的信息",
-    "text": "我们使用 Unity Gaming Services（Unity Technologies）提供匿名登录、Cloud Save 和统计分析，使用 Google AdMob（Google）来展示广告，并使用 Google Play Games（Google）在 Android 上提供成就、排行榜和可选登录。Unity、Google 及 Google 的广告合作伙伴依据各自的条款处理信息，并可能在你所在国家或地区以外（包括美国）处理。我们不会出售你的姓名或联系方式（我们并没有这些信息）。Google 及其广告合作伙伴可能会收到“广告”部分所述的广告数据，部分法律将其称为为广告目的而共享信息；你可以通过该部分所述的选项限制这种情况。",
+    "text": "我们使用 Unity Gaming Services（Unity Technologies）提供匿名登录、Cloud Save、统计分析和 Remote Config，使用 Google AdMob（Google）来展示广告，并使用 Google Play Games（Google）在 Android 上提供成就、排行榜和可选登录。Unity、Google 及 Google 的广告合作伙伴依据各自的条款处理信息，并可能在你所在国家或地区以外（包括美国）处理。我们不会出售你的姓名或联系方式（我们并没有这些信息）。Google 及其广告合作伙伴可能会收到“广告”部分所述的广告数据，部分法律将其称为为广告目的而共享信息；你可以通过该部分所述的选项限制这种情况。",
     "link": "阅读 Unity 的隐私政策（英文）",
     "linkAria": "Unity 的隐私政策（英文，在新标签页中打开）",
     "googleLink": "阅读 Google 的隐私政策",

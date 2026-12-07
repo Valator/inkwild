@@ -27,6 +27,9 @@ export function PrivacyPage() {
             <strong>{t('collect.stats.label')}</strong> {t('collect.stats.text')}
           </li>
           <li>
+            <strong>{t('collect.seasonal.label')}</strong> {t('collect.seasonal.text')}
+          </li>
+          <li>
             <strong>{t('collect.ads.label')}</strong> {t('collect.ads.text')}
           </li>
           <li>

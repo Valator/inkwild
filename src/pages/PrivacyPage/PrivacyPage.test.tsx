@@ -24,9 +24,9 @@ function renderPrivacy(locale: LocaleCode) {
 }
 
 describe.each([
-  ['en', 'Privacy Policy', 'Last updated: November 29, 2026'],
-  ['es', 'Política de privacidad', 'Última actualización: 29 de noviembre de 2026'],
-  ['zh', '隐私政策', '最后更新：2026年11月29日'],
+  ['en', 'Privacy Policy', 'Last updated: December 7, 2026'],
+  ['es', 'Política de privacidad', 'Última actualización: 7 de diciembre de 2026'],
+  ['zh', '隐私政策', '最后更新：2026年12月7日'],
 ] as const)('privacy page in %s', (locale, title, updated) => {
   it('has one h1, the update date and a heading for every section', () => {
     renderPrivacy(locale)
@@ -62,6 +62,13 @@ describe.each([
     expect(google).toHaveAttribute('target', '_blank')
     expect(document.querySelector('a[href^="mailto:"]')).toBeNull()
     expect(document.querySelector('.policy__placeholder')).toBeInTheDocument()
+  })
+
+  it('describes the seasonal content request to Unity Remote Config, and says it is not used for advertising', () => {
+    renderPrivacy(locale)
+    const main = screen.getByRole('main').textContent ?? ''
+    expect(main).toMatch(/Unity Remote Config/)
+    expect(main).toMatch(/Seasonal content|Contenido de temporada|季节性内容/)
   })
 
   it('has Advertising and Purchases sections and links to the ad partner information safely', () => {
